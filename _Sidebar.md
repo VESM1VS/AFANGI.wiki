@@ -23,4 +23,4 @@
 * [Verkefni 5](https://github.com/VESM1VS/afangi/blob/master/Verkefni/verkefni5.md)
 * [Verkefni 6](https://github.com/VESM1VS/afangi/blob/master/Verkefni/verkefni6.md)
 
----
+<br>
