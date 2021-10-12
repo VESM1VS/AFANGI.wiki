@@ -55,3 +55,14 @@
 
 -->
 
+---
+
+### Brauðbretti og Led pera, algeng mistök:
+
+* Ekkert ljós
+    - LED pera snýr vitlaust
+    - Sambandsleysi, vírar með haus, brotnir að innan.
+    - Ekki lokuð rás.
+* LED springur
+    - Viðnám vantar
+    - Short Circuit, LED pera er tengd í sömu röðina + og - rás
