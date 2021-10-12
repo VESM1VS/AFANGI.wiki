@@ -55,7 +55,6 @@
 
 -->
 
----
 
 ### Brauðbretti og Led pera, algeng mistök:
 
