@@ -14,7 +14,7 @@
 
 #### Æfingaverkefni og sýnidæmi
 
-1. Pen tool (bezier curve) [æfingaverkefni](https://github.com/VESM1VS/Efni/blob/master/Kennsluefni/03_01_DrawingPen.svg) og
+1. Pen tool (bezier curve) [æfingaverkefni](https://github.com/VESM1VS/vesm1/blob/master/Kennsluefni/03_01_DrawingPen.svg) og
 [kennslumyndband (enska)](https://github.com/VESM1VS/vesm1/blob/master/Kennsluefni/drawpen.webm)
 1. [Path functions, myndband (enska)](https://youtu.be/R8lE2wyfSYY?list=PLynG8gQD-n8Byyq30_FOq9ylUFL1nTkGC)
 1. [Að vinna med myndir (íslenska)](http://wiki.fablab.is/wiki/Inkscape_byrjendur_vinna_med_myndir)
