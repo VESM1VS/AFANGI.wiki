@@ -11,6 +11,8 @@
 1. [Lóðun](https://github.com/VESM1VS/afangi/wiki/Lóðun)
 1. [Mekatrónik](https://github.com/VESM1VS/afangi/wiki/Mekatr%C3%B3nik)
 
+---
+
 ### Verkefni
 
 * [Verkefni 1](https://github.com/VESM1VS/afangi/blob/master/Verkefni/verkefni1.md)
@@ -20,4 +22,4 @@
 * [Verkefni 5](https://github.com/VESM1VS/afangi/blob/master/Verkefni/verkefni5.md)
 * [Verkefni 6](https://github.com/VESM1VS/afangi/blob/master/Verkefni/verkefni6.md)
 
-
+---
