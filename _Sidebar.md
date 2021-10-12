@@ -2,8 +2,6 @@
 
 * [Kennsluáætlun (pdf)](https://github.com/VESM1VS/AFANGI/blob/main/VESM1VS05AU_H21-2.pdf)
 
----
-
 ### Námsefni
 
 1. [Inkscape](https://github.com/VESM1VS/afangi/wiki/Inkscape)
