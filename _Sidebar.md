@@ -16,12 +16,15 @@
 ---
 
 ### Verkefni
-
-* [Verkefni 1](https://github.com/VESM1VS/afangi/blob/master/Verkefni/verkefni1.md)
-* [Verkefni 2](https://github.com/VESM1VS/afangi/blob/master/Verkefni/verkefni2.md)
-* [Verkefni 3](https://github.com/VESM1VS/afangi/blob/master/Verkefni/verkefni3.md)
-* [Verkefni 4](https://github.com/VESM1VS/afangi/blob/master/Verkefni/verkefni4.md)
-* [Verkefni 5](https://github.com/VESM1VS/afangi/blob/master/Verkefni/verkefni5.md)
-* [Verkefni 6](https://github.com/VESM1VS/afangi/blob/master/Verkefni/verkefni6.md)
-
+<!--
+* [Tímaverkefni 1](https://github.com/VESM1VS/afangi/blob/master/Verkefni/verkefni1.md)
+* [Tímaverkefni 2](https://github.com/VESM1VS/afangi/blob/master/Verkefni/verkefni2.md)
+* [Tímaverkefni 3](https://github.com/VESM1VS/afangi/blob/master/Verkefni/verkefni3.md)
+* [Tímaverkefni 4](https://github.com/VESM1VS/afangi/blob/master/Verkefni/verkefni4.md)
+* [Tímaverkefni 5](https://github.com/VESM1VS/afangi/blob/master/Verkefni/verkefni5.md)
+* [Tímaverkefni 6](https://github.com/VESM1VS/afangi/blob/master/Verkefni/verkefni6.md)
+* [Tímaverkefni 7](https://github.com/VESM1VS/afangi/blob/master/Verkefni/verkefni7.md)
+* [Tímaverkefni 8](https://github.com/VESM1VS/afangi/blob/master/Verkefni/verkefni8.md)
+* [Tímaverkefni 9](https://github.com/VESM1VS/afangi/blob/master/Verkefni/verkefni9.md)
+-->
 <br>
