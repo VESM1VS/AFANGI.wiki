@@ -1,6 +1,6 @@
 ## Efnisyfirlit
 
-* [Kennsluáætlun]()
+* [Kennsluáætlun (pdf)]()
 ---
 
 ### Námsefni
