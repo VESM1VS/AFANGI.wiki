@@ -5,7 +5,7 @@
 ### Námsefni
 
 1. [Inkscape](https://github.com/VESM1VS/H21-1/wiki/Inkscape)
-1. [Laserskurður](https://github.com/VESM1VS/H21-1/wiki/Laserprentun)
+1. [Laserprentun](https://github.com/VESM1VS/H21-1/wiki/Laserprentun)
 1. [Rafeindatækni](https://github.com/VESM1VS/H21-1/wiki/Rafeindatækni)
 1. [Íhlutir](https://github.com/VESM1VS/H21-1/wiki/Ihlutir)
 1. [Lóðun](https://github.com/VESM1VS/H21-1/wiki/Lóðun)
