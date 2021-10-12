@@ -2,19 +2,6 @@ Kennsluáætlun:
 - [Kennsluáætlun (pdf)]()
 
 
-Vika | Tími 1 | Tími 2
---- | --- | ---
-1 |  Inkscape | LaserPrentun 
-2 |  Rafmagn | Rafmagn 
-3 |  Lóðun | Lóðun
-4 |  Simon Says  | Simon Says
-5 |  Simon Says | Mekatrónik
-6 |  Mekatrónik | Animatronics
-7 |  Animatronics | Animatronics 
-
-
----
-
 Verkefni | Vægi | Tími
  --- | --- | --- 
 V1: Rafmagn | 15% | 8 klst 
