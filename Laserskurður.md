@@ -1,8 +1,8 @@
 ### Grunnatriðin
-
+* [Laser cutting projects](https://www.instructables.com/workshop/laser-cutting/projects/)
 * [Laser cutting basics](https://www.instructables.com/Laser-Cutting-Basics/)
 * [Nafnspjald, fablab](https://youtu.be/iF8Tn-4U7_M?list=PLm7mAipxdK9_usfFFY3WY84ZJknJEeiUZ)
-* [Laser cutting projects](https://www.instructables.com/workshop/laser-cutting/projects/)
+* [10 Tips and Tricks for Laser Engraving and Cutting](https://www.instructables.com/10-Tips-and-Tricks-for-Laser-Engraving-and-Cutting/)
 <!-- * [Inkscape For Laser Cutting (myndband)](https://www.youtube.com/watch?v=fCw5lE_vbbc) -->
 
 ---
@@ -13,7 +13,6 @@
 * Laserskurður: Þykkt línu skiptir ekki máli fyrir laserskurð, fer bara í miðju. 0.4 mm skurður.
 * Rastering í laser (engraving): Engar línur → hafðu ,,fill" í svörtum lit (dekkri litur = skýrari rastering).
 * þykkt á plexigleri er 3mm, þykkt á krossviði er um 3-6 mm.
-* [10 Tips and Tricks for Laser Engraving and Cutting](https://www.instructables.com/10-Tips-and-Tricks-for-Laser-Engraving-and-Cutting/)
 
 ---
 
