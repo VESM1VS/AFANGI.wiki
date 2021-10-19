@@ -24,7 +24,7 @@
 ### Rafrásarteikningar 
 1. [Tákn](https://learn.sparkfun.com/tutorials/how-to-read-a-schematic) 
 1. [Að teikna rafrás með Circuit Diagram (forrit)](https://www.circuit-diagram.org/)
-1. [Reading Schematics (myndbönd)](https://www.youtube.com/playlist?list=PLRIGIzu0Z7KlgW8opExMBJRRqzabtFUkC)
+<!-- 1. [Reading Schematics (myndbönd)](https://www.youtube.com/playlist?list=PLRIGIzu0Z7KlgW8opExMBJRRqzabtFUkC) -->
 
 ---
 
