@@ -1,4 +1,4 @@
-#### Aðstaða og öryggi
+### Aðstaða og öryggi
 
 1. Hafa gott loftrými, t.d. opinn gluggi og vifta, ekki anda að þér reyknum.
 1. Hafa undirlag sem þolir hita.
@@ -10,14 +10,14 @@
 
 ---
 
-#### Hitastig við lóðun með blý-tini (e. lead soldering)
+### Hitastig við lóðun með blý-tini (e. lead soldering)
 
 * 315 gráður Celsíur fyrir snögga lóðun á punktum, 60/40 tin (60% tin, 40% blý)
 * 370 gráður fyrir holur snögglega, 60/40 tin.
 
 ---
 <!--
-#### Lóðun með blýlausu tini (e. lead free soldering)
+### Lóðun með blýlausu tini (e. lead free soldering)
 
 Oft blanda af tini, silfri og kopar.
 
@@ -29,7 +29,7 @@ Oft blanda af tini, silfri og kopar.
 ---
 -->
 
-#### Sýnidæmi og myndbönd
+### Sýnidæmi og myndbönd
 1. [Electronics Class: Soldering](https://www.instructables.com/lesson/Soldering-1/)
 1. [Adafruit Guide To Excellent Soldering](https://learn.adafruit.com/adafruit-guide-excellent-soldering/tools)
 1. [How to solder header pins](https://www.youtube.com/watch?v=8Z-2wPWGnqE)
@@ -39,13 +39,13 @@ Oft blanda af tini, silfri og kopar.
 
 ---
 
-#### Vírar
+### Vírar
 * [Working with Wire](https://learn.sparkfun.com/tutorials/working-with-wire)
 * [Að lóða vír saman](https://www.youtube.com/watch?v=Zu3TYBs65FM)
 
 ---
 
-#### Crimp töng
+### Crimp töng
 
 * [Dupont Crimp Tool Tutorial](https://www.instructables.com/Dupont-Crimp-Tool-Tutorial/)
 * [Five Tricks for working with Dupont wires](https://www.youtube.com/watch?v=eI3fxTH6f6I)
