@@ -5,7 +5,7 @@
 
 ---
 
-#### Inkscape og Laserprentun
+### Inkscape og Laserprentun
 
 * [Inkscape grunnatriði fyrir laser, gerð nafnspjalds (myndband á íslensku)](https://youtu.be/iF8Tn-4U7_M?list=PLm7mAipxdK9_usfFFY3WY84ZJknJEeiUZ)
 * [Inkscape viðbætur (extensions)](https://inkscape.org/gallery/=extension/)
@@ -18,7 +18,7 @@
 - slóðin fyrir extension í windows: C:\Program Files\Inkscape\share\inkscape\extensions  
 -->
 
-#### Gagnlegir punktar fyrir laserprentun
+### Gagnlegir punktar fyrir laserprentun
 
 * Þykkt línu skiptir ekki máli fyrir laserprentun, fer bara í miðju. 0.4 mm skurður
 * þykkt á plexigleri er 3mm, þykkt á krossviði er um 3-6 mm
