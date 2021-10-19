@@ -14,7 +14,7 @@ Flest lífræn efni er hægt að skera auðveldlega, þar með talin plastefni o
 
 ---
 
-### Gagnlegir punktar 
+### Stillingar 
 
 * Laserskurður: Ekki hafa fyllingu (fill) → hafðu línur **rauðar** (í stroke paint) → hafðu þykktina 0.2 mm (í stroke style).
 * Laserskurður: Þykkt línu skiptir ekki máli fyrir laserskurð, fer bara í miðju. 0.4 mm skurður.
