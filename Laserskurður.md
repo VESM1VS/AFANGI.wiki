@@ -1,5 +1,10 @@
-### Grunnatriðin
+Tölvustýrðar laserskurðarvélar eru notaðar til að skera og grafa í efni. Laser er í raun skammstöfun fyrir Light Amplification by Stimulation of Emitted Radiation, en þetta þýðir í raun að laser örvar ljós og beinir því í tiltekna átt. Ljósið er leitt í gegnum rör sem inniheldur spegla, og skýst svo út að efninu. Laserinn er með ljóstíðni sína stillta á eigintíðni einhvers mögnunarmiðils – gjarnan kodíoxíð, nitur, vetni eða helíum – til að grafa sig í gegnum efni. [FabWiki](http://wiki.fablab.is/wiki/Laserskur%C3%B0ur)
+
 * [Laser cutting projects](https://www.instructables.com/workshop/laser-cutting/projects/)
+
+---
+
+### Grunnatriðin
 * [Laser cutting basics](https://www.instructables.com/Laser-Cutting-Basics/)
 * [Nafnspjald, fablab](https://youtu.be/iF8Tn-4U7_M?list=PLm7mAipxdK9_usfFFY3WY84ZJknJEeiUZ)
 * [10 Tips and Tricks for Laser Engraving and Cutting](https://www.instructables.com/10-Tips-and-Tricks-for-Laser-Engraving-and-Cutting/)
