@@ -16,7 +16,7 @@
 * 370 gráður fyrir holur snögglega, 60/40 tin.
 
 ---
-
+<!--
 #### Lóðun með blýlausu tini (e. lead free soldering)
 
 Oft blanda af tini, silfri og kopar.
@@ -27,6 +27,7 @@ Oft blanda af tini, silfri og kopar.
 * [Solder Alloys Test - Lead and Lead Free Solder](https://www.youtube.com/watch?v=_f7-5c2B5YY)
 
 ---
+-->
 
 #### Sýnidæmi og myndbönd
 1. [Electronics Class: Soldering](https://www.instructables.com/lesson/Soldering-1/)
