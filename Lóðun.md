@@ -7,13 +7,8 @@
 1. Nota rakan svamp til að hreinsa odd í byrjun.
 1. Ef of mikill hiti eða of lengi þá hætta á að bræða rásir (e. circuits).
 1. Ef of lítill hiti þá færðu kalda lóðningu (e. cold solder joint) sem lítur út einsog dropi.
-
----
-
-### Hitastig við lóðun með blý-tini (e. lead soldering)
-
-* 315 gráður Celsíur fyrir snögga lóðun á punktum, 60/40 tin (60% tin, 40% blý)
-* 370 gráður fyrir holur snögglega, 60/40 tin.
+1. 315 gráður Celsíur fyrir snögga lóðun á punktum, 60/40 tin (60% tin, 40% blý)
+1. 370 gráður fyrir holur snögglega, 60/40 tin.
 
 ---
 <!--
