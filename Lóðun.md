@@ -3,12 +3,18 @@
 1. Hafa gott loftrými, t.d. opinn gluggi og vifta, ekki anda að þér reyknum.
 1. Hafa undirlag sem þolir hita.
 1. Passa snúrur og umgengni í kring.
+1. Mundu að slökkva á lóðunartækinu í lok tímans.
 1. Muna að þvo vel hendur eftir að hafa lóðað, blýagnir á höndum.
-1. Nota rakan svamp til að hreinsa odd í byrjun.
-1. Ef of mikill hiti eða of lengi þá hætta á að bræða rásir (e. circuits).
-1. Ef of lítill hiti þá færðu kalda lóðningu (e. cold solder joint) sem lítur út einsog dropi.
+
+---
+
+### Lóðun 
+1. Nota rakan svamp til að hreinsa odd í byrjun og í lokin.
+1. Hreinsaðu odd í hvert sinn sem þú lóðar.
 1. 315 gráður Celsíur fyrir snögga lóðun á punktum, 60/40 tin (60% tin, 40% blý)
 1. 370 gráður fyrir holur snögglega, 60/40 tin.
+1. Ef of mikill hiti eða of lengi þá hætta á að bræða rásir (e. circuits).
+1. Ef of lítill hiti þá færðu kalda lóðningu (e. cold solder joint) sem lítur út einsog dropi.
 
 ---
 <!--
@@ -24,7 +30,7 @@ Oft blanda af tini, silfri og kopar.
 ---
 -->
 
-### Sýnidæmi og myndbönd
+### Sýnidæmi
 1. [Electronics Class: Soldering](https://www.instructables.com/lesson/Soldering-1/)
 1. [Adafruit Guide To Excellent Soldering](https://learn.adafruit.com/adafruit-guide-excellent-soldering/tools)
 1. [How to solder header pins](https://www.youtube.com/watch?v=8Z-2wPWGnqE)
