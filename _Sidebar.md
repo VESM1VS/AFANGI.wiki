@@ -4,8 +4,8 @@
 
 ### Námsefni
 
-1. [Inkscape](https://github.com/VESM1VS/afangi/wiki/Inkscape)
-1. [Laserprentun](https://github.com/VESM1VS/afangi/wiki/Laserprentun)
+1. [2D hönnun](https://github.com/VESM1VS/afangi/wiki/Inkscape)
+1. [Laserskurður](hhttps://github.com/VESM1VS/AFANGI/wiki/Laserskur%C3%B0ur)
 1. [Rafeindatækni](https://github.com/VESM1VS/afangi/wiki/Rafeindatækni)
 1. [Íhlutir](https://github.com/VESM1VS/afangi/wiki/Ihlutir)
 1. [Lóðun](https://github.com/VESM1VS/afangi/wiki/Lóðun)
