@@ -8,8 +8,8 @@ Flest lífræn efni er hægt að skera auðveldlega, þar með talin plastefni o
 
 ### Grunnatriðin
 * [Laser cutting basics](https://www.instructables.com/Laser-Cutting-Basics/)
-* [Nafnspjald, fablab](https://youtu.be/iF8Tn-4U7_M?list=PLm7mAipxdK9_usfFFY3WY84ZJknJEeiUZ)
 * [10 Tips and Tricks for Laser Engraving and Cutting](https://www.instructables.com/10-Tips-and-Tricks-for-Laser-Engraving-and-Cutting/)
+* [Nafnspjald, fablab](https://youtu.be/iF8Tn-4U7_M?list=PLm7mAipxdK9_usfFFY3WY84ZJknJEeiUZ)
 <!-- * [Inkscape For Laser Cutting (myndband)](https://www.youtube.com/watch?v=fCw5lE_vbbc) -->
 
 ---
