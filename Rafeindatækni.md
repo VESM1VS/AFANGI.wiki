@@ -64,4 +64,4 @@
     - Ekki lokuð rás.
 * LED springur
     - Viðnám vantar
-    - Short Circuit, LED pera er tengd í sömu röðina + og - rás
+    - Short Circuit, LED pera er tengd í sömu röð.
