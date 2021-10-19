@@ -1,6 +1,4 @@
-Tilgangur þessa hluta áfangans er að gefa ykkur sýn á vélfræði hluta áfangans þ.e hvernig við breytum snúningshreyfingu rafmagnsmótors í hreyfingu sem við þurfum hverju sinni.<br>
-
-Við lærum á mótora, snúningsvægi, afl, kraft og gírun sem og skoða og breyta hringhreyfingu í annarskonar hreyfingu t.d. línulega hreyfingu. 
+Tilgangur þessa hluta áfangans er að gefa ykkur sýn á vélfræði eins og hvernig við breytum snúningshreyfingu rafmagnsmótors í hreyfingu sem við þurfum hverju sinni. Við lærum á mótora, snúningsvægi, afl, kraft og gírun sem og skoða og breyta hringhreyfingu í annarskonar hreyfingu t.d. línulega hreyfingu. 
 
 ---
 <!--
