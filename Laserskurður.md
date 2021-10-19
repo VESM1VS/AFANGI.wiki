@@ -11,7 +11,7 @@
 
 * Þykkt línu skiptir ekki máli fyrir laserskruð, fer bara í miðju. 0.4 mm skurður
 * þykkt á plexigleri er 3mm, þykkt á krossviði er um 3-6 mm
-* Laser eltir litalínur, laserprentari ræður við max 4 liti.
+* Laser eltir litalínur, notaðu svartan lit fyrir skurð. 
 * Laserskurður / Vynilskurður : Engin fylling (fill) → hafðu línur rauðar (í stroke paint) → hafðu þykktina 0.2 mm (í stroke style)
 * Rastering í laser (engraving) : Engar línur → hafðu ,,fill" í svörtum lit (dekkri litur = skýrari rastering)
 * [10 Tips and Tricks for Laser Engraving and Cutting](https://www.instructables.com/10-Tips-and-Tricks-for-Laser-Engraving-and-Cutting/)
