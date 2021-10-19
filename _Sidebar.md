@@ -4,7 +4,7 @@
 
 ### Námsefni
 
-1. [2D hönnun](https://github.com/VESM1VS/afangi/wiki/Inkscape)
+1. [2D hönnun](https://github.com/VESM1VS/AFANGI/wiki/2D-h%C3%B6nnun)
 1. [Laserskurður](https://github.com/VESM1VS/AFANGI/wiki/Laserskur%C3%B0ur)
 1. [Rafeindatækni](https://github.com/VESM1VS/afangi/wiki/Rafeindatækni)
 1. [Íhlutir](https://github.com/VESM1VS/afangi/wiki/Ihlutir)
