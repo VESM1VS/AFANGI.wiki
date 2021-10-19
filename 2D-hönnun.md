@@ -1,4 +1,4 @@
-#### Grunnatriðin og umhverfið í Inkscape
+### Inkscape
 
 * [Inkscape heimasíðan](https://inkscape.org/learn/tutorials/)
 * [Inkscape kynning](https://www.youtube.com/watch?v=pa6a7oz7vEE)
@@ -12,7 +12,7 @@
 
 ---
 
-#### Æfingaverkefni og sýnidæmi
+### Æfingaverkefni og sýnidæmi
 
 1. Pen tool (bezier curve) [æfingaverkefni](https://github.com/VESM1VS/afangi/blob/master/Kennsluefni/03_01_DrawingPen.svg) og
 [kennslumyndband (enska)](https://github.com/VESM1VS/afangi/blob/master/Kennsluefni/drawpen.webm)
