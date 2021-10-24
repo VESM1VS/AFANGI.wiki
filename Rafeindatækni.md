@@ -14,10 +14,15 @@
 
 ---
 
-### Rafrásir (rað- og hliðtengd)
+### Raðteng rás 
+1. [myndband](https://www.youtube.com/watch?v=VV6tZ3Aqfuc&list=PLWv9VM947MKi_7yJ0_FCfzTBXpQU-Qd3K&index=4) 
+1. [vefgrein](https://www.allaboutcircuits.com/textbook/direct-current/chpt-5/simple-series-circuits/)
 
-- Raðtengd rás [myndband](https://www.youtube.com/watch?v=VV6tZ3Aqfuc&list=PLWv9VM947MKi_7yJ0_FCfzTBXpQU-Qd3K&index=4) og [vefgrein](https://www.allaboutcircuits.com/textbook/direct-current/chpt-5/simple-series-circuits/)
-- Hliðtengd rás [myndband](https://www.youtube.com/watch?v=5uyJezQNSHw&list=PLWv9VM947MKi_7yJ0_FCfzTBXpQU-Qd3K&index=6) og [vefgrein](https://www.allaboutcircuits.com/textbook/direct-current/chpt-5/simple-parallel-circuits/)
+---
+
+### Hliðtengd rás
+1. [myndband](https://www.youtube.com/watch?v=5uyJezQNSHw&list=PLWv9VM947MKi_7yJ0_FCfzTBXpQU-Qd3K&index=6)
+1. [vefgrein](https://www.allaboutcircuits.com/textbook/direct-current/chpt-5/simple-parallel-circuits/)
 
 ---
 
@@ -40,21 +45,6 @@
 - [Allskonar reiknivélar](https://www.digikey.com/en/resources/online-conversion-calculators)
 
 ---
-
-
-<!--
-
-### Lögmál 
-* [Ohm’s Law - How Voltage, Current, and Resistance Relate](https://www.allaboutcircuits.com/textbook/direct-current/chpt-2/voltage-current-resistance-relate/)
-  * [An Analogy for Ohm’s Law](https://www.allaboutcircuits.com/textbook/direct-current/chpt-2/analogy-ohms-law/)
-* [Power in Electric Circuits](https://www.allaboutcircuits.com/textbook/direct-current/chpt-2/power-electric-circuits/)
-  * [Calculating Electric Power](https://www.allaboutcircuits.com/textbook/direct-current/chpt-2/calculating-electric-power/)
-* [Kirchhoff's Voltage Law (KVL)](https://www.allaboutcircuits.com/textbook/direct-current/chpt-6/kirchhoffs-voltage-law-kvl/)
-
-* [Lesson 3: Electricity](https://www.instructables.com/lesson/Electricity-2/) 
-
--->
-
 
 ### Brauðbretti og Led pera, algeng mistök:
 
