@@ -1,9 +1,9 @@
-## Inkscape
+### Inkscape
 [Inkscape](https://inkscape.org/learn/tutorials/) er frjálst teikniforrit til að vinna með vigurmyndir. Forritið útfærir SVG-sniðið sem eigið snið en styður mörg önnur vigurmyndasnið og útflutning í PNG-rastamynd. Forritið er öflugt teikniforrit sem styður allar helstu teikniaðgerðir, umbrot texta (m.a. fyrir flóknar skriftir) og litakerfi. Kynning á Inkscape, [myndband](https://www.youtube.com/watch?v=pa6a7oz7vEE).
 
 ---
 
-### Helstu aðgerðir í Inkscape
+#### Helstu aðgerðir í Inkscape
 
 * [All 21 Inkscape Tools Explained in 10 Minutes](https://www.youtube.com/watch?v=qq7HsMvEVmU)
 * [Inkscape Explained (8 myndbönd)](https://www.youtube.com/playlist?list=PLynG8gQD-n8Byyq30_FOq9ylUFL1nTkGC&)
