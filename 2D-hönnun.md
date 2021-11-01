@@ -16,15 +16,15 @@
 ---
 
 #### Að vinna með `path` 
-1. Pen tool (bezier curve) [æfingaverkefni](https://github.com/VESM1VS/afangi/blob/master/Kennsluefni/03_01_DrawingPen.svg) og
+- Pen tool (bezier curve) [æfingaverkefni](https://github.com/VESM1VS/afangi/blob/master/Kennsluefni/03_01_DrawingPen.svg) og
 [kennslumyndband (niðurhal)](https://github.com/VESM1VS/afangi/blob/master/Kennsluefni/drawpen.webm)
-1. [Path functions (myndband)](https://youtu.be/R8lE2wyfSYY?list=PLynG8gQD-n8Byyq30_FOq9ylUFL1nTkGC)
+- [Path functions (myndband)](https://youtu.be/R8lE2wyfSYY?list=PLynG8gQD-n8Byyq30_FOq9ylUFL1nTkGC)
 
 ---
 
 #### Að vinna með rastermyndir
-1. [Að vinna með myndir](http://wiki.fablab.is/wiki/Inkscape_byrjendur_vinna_med_myndir)
-1. [Að flytja inn mynd og breyta í vektor (myndband)](https://www.youtube.com/watch?v=37040oburxc&list=PLm7mAipxdK9_usfFFY3WY84ZJknJEeiUZ&index=3)
+- [Að vinna með myndir](http://wiki.fablab.is/wiki/Inkscape_byrjendur_vinna_med_myndir)
+- [Að flytja inn mynd og breyta í vektor (myndband)](https://www.youtube.com/watch?v=37040oburxc&list=PLm7mAipxdK9_usfFFY3WY84ZJknJEeiUZ&index=3)
 
 <!-- 1. [Inkscape Beginner Tutorials](https://www.youtube.com/playlist?list=PLynG8gQD-n8BMplEVZVsoYlaRgqzG1qc4)  -->
 
