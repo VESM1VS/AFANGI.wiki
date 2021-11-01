@@ -3,7 +3,7 @@
 
 ---
 
-### Helstu aðgerðir í Inkscape
+#### Helstu aðgerðir í Inkscape
 
 * [All 21 Inkscape Tools Explained in 10 Minutes](https://www.youtube.com/watch?v=qq7HsMvEVmU)
 * [Inkscape Explained (8 myndbönd)](https://www.youtube.com/playlist?list=PLynG8gQD-n8Byyq30_FOq9ylUFL1nTkGC&)
@@ -15,14 +15,14 @@
 
 ---
 
-### Að vinna með `path` 
+#### Að vinna með `path` 
 1. Pen tool (bezier curve) [æfingaverkefni](https://github.com/VESM1VS/afangi/blob/master/Kennsluefni/03_01_DrawingPen.svg) og
 [kennslumyndband (niðurhal)](https://github.com/VESM1VS/afangi/blob/master/Kennsluefni/drawpen.webm)
 1. [Path functions (myndband)](https://youtu.be/R8lE2wyfSYY?list=PLynG8gQD-n8Byyq30_FOq9ylUFL1nTkGC)
 
 ---
 
-### Að vinna með rastermyndir
+#### Að vinna með rastermyndir
 1. [Að vinna með myndir](http://wiki.fablab.is/wiki/Inkscape_byrjendur_vinna_med_myndir)
 1. [Að flytja inn mynd og breyta í vektor (myndband)](https://www.youtube.com/watch?v=37040oburxc&list=PLm7mAipxdK9_usfFFY3WY84ZJknJEeiUZ&index=3)
 
