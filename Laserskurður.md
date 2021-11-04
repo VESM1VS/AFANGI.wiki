@@ -16,10 +16,14 @@ Flest lífræn efni er hægt að skera auðveldlega, þar með talin plastefni o
 
 ### Stillingar 
 
-* Laserskurður: Ekki hafa fyllingu (fill) → hafðu línur **rauðar** (í stroke paint) → hafðu þykktina 0.2 mm (í stroke style).
-* Laserskurður: Þykkt línu skiptir ekki máli fyrir laserskurð, fer bara í miðju. 0.4 mm skurður.
-* Rastering í laser (engraving): Engar línur → hafðu ,,fill" í svörtum lit (dekkri litur = skýrari rastering).
-* þykkt á plexigleri er 3mm, þykkt á krossviði er um 3-6 mm.
+* Laserskurður:
+   - Ekki hafa fyllingu (fill) → hafðu línur **svartar** (í stroke paint) → hafðu þykktina 0.2 mm (í stroke style).
+   - Þykkt línu skiptir ekki máli fyrir laserskurð, fer bara í miðju. 0.4 mm skurður.
+* Engraving: 
+   - Engar línur → hafðu ,,fill" (dekkri litur = skýrari rastering).
+   - logo og myndir sem á að lita/brenna eiga að vera með `png` sniði.
+* Þykkt á plexigleri er 3mm, þykkt á krossviði er 3 mm.
+<!-- * muna að afhaka MYND í hægra horni, svo skalist ekki -->
 
 ---
 
