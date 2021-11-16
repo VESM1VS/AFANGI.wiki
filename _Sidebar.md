@@ -17,5 +17,6 @@
 * [Verkefni 1](https://github.com/VESM1VS/AFANGI/blob/main/Verkefni/Verkefni1.md)
 * [Verkefni 2](https://github.com/VESM1VS/AFANGI/blob/main/Verkefni/Verkefni2.md)
 * [Verkefni 3](https://github.com/VESM1VS/AFANGI/blob/main/Verkefni/Verkefni3.md)
+* [Verkefni 4](https://github.com/VESM1VS/AFANGI/blob/main/Verkefni/Verkefni4.md)
 
 <br>
