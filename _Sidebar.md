@@ -15,6 +15,6 @@
 
 ### Verkefni
 * [Verkefni 1](https://github.com/VESM1VS/AFANGI/blob/main/Verkefni/Timaverkefni1.md)
-
+* [Verkefni 2](https://github.com/VESM1VS/AFANGI/blob/main/Verkefni/Timaverkefni2.md)
 
 <br>
