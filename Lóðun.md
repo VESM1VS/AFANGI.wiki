@@ -27,7 +27,10 @@ Oft blanda af tini, silfri og kopar.
 * [Lead Free Soldering Compared to Lead Soldering | Tips & Methods |](https://www.youtube.com/watch?v=wx9aszQZ6uE)
 * [Solder Alloys Test - Lead and Lead Free Solder](https://www.youtube.com/watch?v=_f7-5c2B5YY)
 
+1. [Algeng mistök og hvernig má forðast þau](https://youtu.be/Fp37DPZVdRI)
+
 ---
+
 -->
 
 ### Sýnidæmi
@@ -36,7 +39,6 @@ Oft blanda af tini, silfri og kopar.
 1. [How to solder header pins](https://www.youtube.com/watch?v=8Z-2wPWGnqE)
 1. [Soldering: Five Easy Steps](https://www.youtube.com/watch?v=Qps9woUGkvI)
 1. [Desoldering](https://learn.adafruit.com/collins-lab-soldering)
-1. [Algeng mistök og hvernig má forðast þau](https://youtu.be/Fp37DPZVdRI)
 
 ---
 
