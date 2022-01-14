@@ -1,4 +1,4 @@
-Tilgangur þessa hluta áfangans er að gefa ykkur sýn á vélfræði eins og hvernig við breytum snúningshreyfingu rafmagnsmótors í hreyfingu sem við þurfum hverju sinni. Við lærum á mótora, snúningsvægi, afl, kraft og gírun sem og skoða og breyta hringhreyfingu í annarskonar hreyfingu t.d. línulega hreyfingu.
+Tilgangur þessa hluta áfangans er að gefa ykkur sýn á vélfræði eins og hvernig við breytum snúningshreyfingu rafmagnsmótors í hreyfingu sem við þurfum hverju sinni. Við lærum á mótora, snúningsvægi, afl, kraft og gírun sem og skoðum og breytum hringhreyfingu í annarskonar hreyfingu.
 
 - [Motors and Motion](https://www.instructables.com/Motors-and-Motion/) 
 - [Mechanisms (youtube)](https://www.youtube.com/playlist?list=PLhoXNQqrCmEfAaTf0AfQ1Ztxmz2DoZiCk)
@@ -26,7 +26,6 @@ Tilgangur þessa hluta áfangans er að gefa ykkur sýn á vélfræði eins og h
 -->
 
 ## Automata
-
 In order to design and make [automata](https://en.wikipedia.org/wiki/Automaton) It is important to understand how different mechanisms work. No matter how complex a machine may be, it will still be based on simple mechanical principles. All automata make use of one or more mechanisms. You can make just about any machine or automata with 6 mechanisms, either using one or a combination of them. 
 
 - [Rube Goldberg machine](https://www.youtube.com/watch?v=RBOqfLVCDv8) and [2018 Contest](https://www.youtube.com/watch?v=zPVH2admAuw)
