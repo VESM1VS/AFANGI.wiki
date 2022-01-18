@@ -14,7 +14,7 @@
 ---
 
 ### Verkefni
-* [Verkefni 1](https://github.com/VESM1VS/AFANGI/blob/main/Verkefni/Timaverkefni1.md)
+* [Verkefni 1](https://github.com/VESM1VS/AFANGI/blob/main/Verkefni/Timaverkefni1_gus.md)
 * [Verkefni 2](https://github.com/VESM1VS/AFANGI/blob/main/Verkefni/Timaverkefni2.md)
 * [Verkefni 3](https://github.com/VESM1VS/AFANGI/blob/main/Verkefni/Timaverkefni3.md)
 * [Verkefni 4](https://github.com/VESM1VS/AFANGI/blob/main/Verkefni/Timaverkefni4.md)
