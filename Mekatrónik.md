@@ -39,8 +39,6 @@ In order to design and make [automata](https://en.wikipedia.org/wiki/Automaton) 
 [Animatronics](https://en.wikipedia.org/wiki/Animatronics) refers to mechatronic puppets. They are a modern variant of the automaton and are often used for the portrayal of characters in films and in [theme park](https://www.youtube.com/watch?v=tZ4pi5SUmUQ&t=20s) attractions. 
 
 - [Halstaff's Animatronic Workshop](https://www.youtube.com/c/halstaff)
-- [Robotics & Animatronics](https://roborobotics.com/Animatronics/animatronic-mechanical-design/Animatronic-mechanical-design.html)
-- [Poorman's guide to animatronics](https://www.poormansguidetoanimatronics.com/)
 - [Easy DIY Animatronics](https://www.instructables.com/Easy-DIY-Animatronics/) & [animatronic projects](https://create.arduino.cc/projecthub/projects/tags/animatronic)
 
 
