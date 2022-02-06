@@ -1,6 +1,8 @@
-Tilgangur þessa hluta áfangans er að gefa ykkur sýn á vélfræði eins og hvernig við breytum snúningshreyfingu rafmagnsmótors í hreyfingu sem við þurfum hverju sinni. Við lærum á mótora, snúningsvægi, afl, kraft og gírun sem og skoðum og breytum hringhreyfingu í annarskonar hreyfingu.
+Tilgangur þessa hluta er að fá sýn á vélfræði eins og hvernig við breytum snúningshreyfingu rafmagnsmótors í hreyfingu sem við þurfum hverju sinni. Við lærum á mótora og breytum hringhreyfingu í annarskonar hreyfingu.
+<!-- snúningsvægi, afl, kraft og gírun sem og skoðum  -->
 
 - [Motors and Motion](https://www.instructables.com/Motors-and-Motion/) 
+- [Mechanism](https://www.robives.com/mechanism/)
 - [Mechanisms (youtube)](https://www.youtube.com/playlist?list=PLhoXNQqrCmEfAaTf0AfQ1Ztxmz2DoZiCk)
 
 ---
