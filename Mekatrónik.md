@@ -27,21 +27,16 @@ Tilgangur þessa hluta er að fá sýn á vélfræði eins og hvernig við breyt
 
 -->
 
-## Automata
-In order to design and make [automata](https://en.wikipedia.org/wiki/Automaton) It is important to understand how different mechanisms work. No matter how complex a machine may be, it will still be based on simple mechanical principles. All automata make use of one or more mechanisms. You can make just about any machine or automata with 6 mechanisms, either using one or a combination of them, a fun example of this is the [Rube Goldberg machine](https://www.youtube.com/watch?v=RBOqfLVCDv8). 
+## Mechanisms and Automata
+In order to design and make [automata](https://en.wikipedia.org/wiki/Automaton) it is important to understand how different mechanisms work. No matter how complex a machine may be, it will still be based on simple mechanical principles. All automata make use of one or more mechanisms. You can make just about any machine or automata with 6 [simple machines](https://en.wikipedia.org/wiki/Simple_machine), either using one or a combination of them. A popular and fun example is the [Rube Goldberg machine](https://www.youtube.com/watch?v=RBOqfLVCDv8). 
 
 <!--
 - [Making Things Move (chapter 1)](https://github.com/VESM1VS/Efni/blob/main/Kennsluefni/making_things_move.pdf)
-- [Ruby Goldberg 2018 Contest](https://www.youtube.com/watch?v=zPVH2admAuw)
 -->
 
 ---
 
 ## Animatronics
-[Animatronics](https://en.wikipedia.org/wiki/Animatronics) (animation + electronics) refers to mechatronic puppets. They are a modern variant of the automaton and are often used for the portrayal of characters in films, Halloween and in [theme park](https://www.youtube.com/watch?v=tZ4pi5SUmUQ&t=20s) attractions. 
-
-- [Halstaff's Animatronic Workshop](https://www.youtube.com/c/halstaff)
-- [Easy DIY Animatronics](https://www.instructables.com/Easy-DIY-Animatronics/) 
-
+[Animatronics](https://en.wikipedia.org/wiki/Animatronics) (animation + electronics) refers to mechatronic puppets. They are a modern variant of the automaton and are often used for the portrayal of characters in films, Halloween and in [theme park](https://www.youtube.com/watch?v=mQETiT-SjmY&ab_channel=TPMvids) attractions. Here are more [examples](https://www.theatrecrafts.com/pages/home/topics/animatronics/).
 
 ---
