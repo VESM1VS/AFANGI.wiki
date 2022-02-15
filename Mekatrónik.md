@@ -27,7 +27,7 @@ Tilgangur þessa hluta er að fá sýn á vélfræði eins og hvernig við breyt
 
 -->
 
-## Mechanisms and Automata
+### Mechanisms and Automata
 In order to design and make [automata](https://en.wikipedia.org/wiki/Automaton) it is important to understand how different mechanisms work. No matter how complex a machine may be, it will still be based on simple mechanical principles. All automata make use of one or more mechanisms. You can make just about any machine or automata with 6 [simple machines](https://en.wikipedia.org/wiki/Simple_machine), either using one or a combination of them. A popular and fun example is the [Rube Goldberg machine](https://www.youtube.com/watch?v=RBOqfLVCDv8). 
 
 <!--
@@ -36,7 +36,7 @@ In order to design and make [automata](https://en.wikipedia.org/wiki/Automaton) 
 
 ---
 
-## Animatronics
+### Animatronics
 [Animatronics](https://en.wikipedia.org/wiki/Animatronics) (animation + electronics) refers to mechatronic puppets. They are a modern variant of the automaton and are often used for the portrayal of characters in films, Halloween and in [theme park](https://www.youtube.com/watch?v=mQETiT-SjmY&ab_channel=TPMvids) attractions. Here are more [examples](https://www.theatrecrafts.com/pages/home/topics/animatronics/).
 
 ---
