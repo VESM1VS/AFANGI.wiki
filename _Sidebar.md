@@ -2,6 +2,8 @@
 
 [Kennsluáætlun (pdf)]()
 
+---
+
 ### Námsefni
 
 1. [Rafeindatækni](https://github.com/VESM1VS/afangi/wiki/Rafeindatækni)
