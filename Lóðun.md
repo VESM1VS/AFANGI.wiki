@@ -36,7 +36,7 @@ Oft blanda af tini, silfri og kopar.
 
 -->
 
-### Sýnidæmi
+### Tutorial og sýnidæmi
 1. [Electronics Class: Soldering](https://www.instructables.com/lesson/Soldering-1/)
 1. [Adafruit Guide To Excellent Soldering](https://learn.adafruit.com/adafruit-guide-excellent-soldering/tools)
 1. [Desoldering](https://learn.adafruit.com/collins-lab-soldering)
