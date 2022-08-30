@@ -55,3 +55,7 @@ Oft blanda af tini, silfri og kopar.
 
 * [Dupont Crimp Tool Tutorial](https://www.instructables.com/Dupont-Crimp-Tool-Tutorial/)
 * [Five Tricks for working with Dupont wires](https://www.youtube.com/watch?v=eI3fxTH6f6I)
+
+---
+
+[Lóðunaræfingar](https://github.com/VESM1VS/AFANGI/blob/main/Verkefni/l%C3%B3%C3%B0unar%C3%A6fingar.md)
