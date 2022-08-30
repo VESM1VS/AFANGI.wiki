@@ -1,3 +1,5 @@
+### [Lóðunaræfingar](https://github.com/VESM1VS/AFANGI/blob/main/Verkefni/l%C3%B3%C3%B0unar%C3%A6fingar.md)
+
 ### Aðstaða og öryggi
 
 1. Hafa gott loftrými, t.d. opinn gluggi og vifta, ekki anda að þér reyknum.
@@ -58,4 +60,3 @@ Oft blanda af tini, silfri og kopar.
 
 ---
 
-[Lóðunaræfingar](https://github.com/VESM1VS/AFANGI/blob/main/Verkefni/l%C3%B3%C3%B0unar%C3%A6fingar.md)
