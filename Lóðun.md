@@ -51,14 +51,14 @@ Oft blanda af tini, silfri og kopar.
 
 ### Vírar
 * [Working with Wire](https://learn.sparkfun.com/tutorials/working-with-wire)
-* [Að lóða vír saman](https://www.youtube.com/watch?v=Zu3TYBs65FM)
+* [Myndband: Að lóða vír saman](https://www.youtube.com/watch?v=Zu3TYBs65FM)
 
 ---
 
 ### Crimp töng
 
 * [Dupont Crimp Tool Tutorial](https://www.instructables.com/Dupont-Crimp-Tool-Tutorial/)
-* [Five Tricks for working with Dupont wires](https://www.youtube.com/watch?v=eI3fxTH6f6I)
+* [Myndband: Five Tricks for working with Dupont wires](https://www.youtube.com/watch?v=eI3fxTH6f6I)
 
 ---
 
