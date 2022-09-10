@@ -4,3 +4,4 @@
 1. [Rofar](https://www.instructables.com/lesson/Switches/)
 1. [Piezo Buzzer](https://www.youtube.com/watch?v=AQIayZgeqq4)
 1. [Arduino Uno (myndband)](https://www.youtube.com/watch?v=CSx6k-zXlLE&list=PLYutciIGBqC2FdMRLZIbPJ-pr7_0KByDN&index=2)
+1. [Servo mótor](https://lastminuteengineers.com/servo-motor-arduino-tutorial/)
