@@ -39,7 +39,6 @@ In order to design and make [automata](https://en.wikipedia.org/wiki/Automaton) 
 ### Animatronics
 [Animatronics](https://en.wikipedia.org/wiki/Animatronics) (animation + electronics) refers to mechatronic puppets. They are a modern variant of the automaton and are often used for the portrayal of characters in films, Halloween and in [theme park](https://www.youtube.com/watch?v=mQETiT-SjmY&ab_channel=TPMvids) attractions. Here are more [examples](https://www.theatrecrafts.com/pages/home/topics/animatronics/).
 
----
 <!--
 #### Halloween
 - [Bandit the DIY Servo Animatronic Parrot](https://www.servomagazine.com/magazine/article/june2015_Koci)
@@ -63,6 +62,8 @@ In order to design and make [automata](https://en.wikipedia.org/wiki/Automaton) 
 - [Omars Haunted Trail](http://omarshauntedtrail.com/Props/props.htm)
 
 -->
+
+---
 
 <!-- 
 - [Cauldron creep](https://www.youtube.com/watch?v=4t6pAuB6jDY), [teikningar og mælingar](http://devilschariot.blogspot.com/)
