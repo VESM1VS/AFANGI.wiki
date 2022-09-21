@@ -5,4 +5,7 @@
 1. [Piezo Buzzer](https://www.youtube.com/watch?v=AQIayZgeqq4)
 1. [Arduino Uno (myndband)](https://www.youtube.com/watch?v=CSx6k-zXlLE&list=PLYutciIGBqC2FdMRLZIbPJ-pr7_0KByDN&index=2)
 1. [Servo mótor](https://lastminuteengineers.com/servo-motor-arduino-tutorial/)
+1. [DC mótor]([DC mótor](https://www.instructables.com/Motors-and-Motion/))
 1. [Transistor](https://www.instructables.com/Transistors/)
+1. [L298N DC Motor Driver](https://lastminuteengineers.com/l298n-dc-stepper-driver-arduino-tutorial/)
+1. [Adafruit PCA9685 16-Channel Servo Driver](https://learn.adafruit.com/16-channel-pwm-servo-driver) 
