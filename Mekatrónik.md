@@ -5,33 +5,14 @@ Sjá nánar [Motors and Motion](https://www.instructables.com/Motors-and-Motion/
 
 ---
 
-<!--
-### Vélfræði, lesefni
-
-- [Kafli 7.2 - Classical Mechanics](https://curriculum.vexrobotics.com/curriculum/speed-power-torque-and-dc-motors/classical-mechanics.html)
-- [Kafli 7.3 - DC Motors](https://curriculum.vexrobotics.com/curriculum/speed-power-torque-and-dc-motors/dc-motors.html)
-- [Kafli 7.6 - Formulas](https://curriculum.vexrobotics.com/curriculum/speed-power-torque-and-dc-motors/formulas.html)
-- [Kafli 8 - Mechanical Power Transmission](https://curriculum.vexrobotics.com/curriculum/mechanical-power-transmission.html)
-  - [Kafli 8.2](https://curriculum.vexrobotics.com/curriculum/mechanical-power-transmission/power-transmission.html)
-  - [Kafli 8.3](https://curriculum.vexrobotics.com/curriculum/mechanical-power-transmission/gear-teeth-and-pitch.html)
-  - [Kafli 8.4](https://curriculum.vexrobotics.com/curriculum/mechanical-power-transmission/gear-ratios.html)
-  - [Kafli 8.5](https://curriculum.vexrobotics.com/curriculum/mechanical-power-transmission/motion-reversal-and-idler-gears.html)
-  - [Kafli 8.6](https://curriculum.vexrobotics.com/curriculum/mechanical-power-transmission/compound-gear-reduction.html)
-  - [Kafli 8.7](https://curriculum.vexrobotics.com/curriculum/mechanical-power-transmission/other-types-of-reductions.html)
-  - [Kafli 8.8](https://curriculum.vexrobotics.com/curriculum/mechanical-power-transmission/applying-gear-ratios-to-dc-motor-systems.html)
-- [Mælieiningar og formúlur](https://github.com/VESM1VS/Efni/blob/master/Kennsluefni/M%C3%A6lieiningar.md)
-
----
-
--->
 ### Mótorar
 
-#### Servos
+1. Servos
    1. [SG90](https://lastminuteengineers.com/servo-motor-arduino-tutorial/)
    1. [MG995](https://www.electronicoscaldas.com/datasheet/MG995_Tower-Pro.pdf)
    1. [Servo tester](https://www.allelectronics.com/item/str-110/servo-tester/1.html), sjá [tengingar](https://www.youtube.com/watch?v=--bpb485i1Q).
    1. [16-Channel Servo Driver](https://learn.adafruit.com/16-channel-pwm-servo-driver) og [Dronebot: vefgrein](https://dronebotworkshop.com/servo-motors-with-arduino/#PCA9685_Servo_Driver_Board)
-#### DC mótorar
+1. DC mótorar
    1. [6V Hobby DC mótor](https://www.robotshop.com/media/files/pdf/datasheet-711.pdf)
    1. [118 RPM HD Premium Planetary Gear Motor](https://www.servocity.com/118-rpm-hd-premium-planetary-gear-motor/)
    1. [L298N DC Motor Driver](https://lastminuteengineers.com/l298n-dc-stepper-driver-arduino-tutorial/)
@@ -81,4 +62,20 @@ In order to design and make [automata](https://en.wikipedia.org/wiki/Automaton) 
 <!-- 
 - [Cauldron creep](https://www.youtube.com/watch?v=4t6pAuB6jDY), [teikningar og mælingar](http://devilschariot.blogspot.com/)
 - [How To Scissor Prop part 1](https://www.youtube.com/watch?v=z1G8xuvyhHk&ab_channel=deoblo85),  [scissor part 2](https://www.youtube.com/watch?v=dj2RxPFyLcM&ab_channel=deoblo85), [Zombie clown prop with scissor](https://www.youtube.com/watch?v=Cjkal0K9-PI&ab_channel=deoblo85)
+-->
+
+<!--
+### Vélfræði, lesefni
+- [Kafli 7.2 - Classical Mechanics](https://curriculum.vexrobotics.com/curriculum/speed-power-torque-and-dc-motors/classical-mechanics.html)
+- [Kafli 7.3 - DC Motors](https://curriculum.vexrobotics.com/curriculum/speed-power-torque-and-dc-motors/dc-motors.html)
+- [Kafli 7.6 - Formulas](https://curriculum.vexrobotics.com/curriculum/speed-power-torque-and-dc-motors/formulas.html)
+- [Kafli 8 - Mechanical Power Transmission](https://curriculum.vexrobotics.com/curriculum/mechanical-power-transmission.html)
+  - [Kafli 8.2](https://curriculum.vexrobotics.com/curriculum/mechanical-power-transmission/power-transmission.html)
+  - [Kafli 8.3](https://curriculum.vexrobotics.com/curriculum/mechanical-power-transmission/gear-teeth-and-pitch.html)
+  - [Kafli 8.4](https://curriculum.vexrobotics.com/curriculum/mechanical-power-transmission/gear-ratios.html)
+  - [Kafli 8.5](https://curriculum.vexrobotics.com/curriculum/mechanical-power-transmission/motion-reversal-and-idler-gears.html)
+  - [Kafli 8.6](https://curriculum.vexrobotics.com/curriculum/mechanical-power-transmission/compound-gear-reduction.html)
+  - [Kafli 8.7](https://curriculum.vexrobotics.com/curriculum/mechanical-power-transmission/other-types-of-reductions.html)
+  - [Kafli 8.8](https://curriculum.vexrobotics.com/curriculum/mechanical-power-transmission/applying-gear-ratios-to-dc-motor-systems.html)
+- [Mælieiningar og formúlur](https://github.com/VESM1VS/Efni/blob/master/Kennsluefni/M%C3%A6lieiningar.md)
 -->
