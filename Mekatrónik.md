@@ -49,7 +49,8 @@ In order to design and make [automata](https://en.wikipedia.org/wiki/Automaton) 
 ---
 
 ### Animatronics
-[Animatronics](https://en.wikipedia.org/wiki/Animatronics) (animation + electronics) refers to mechatronic puppets. They are a modern variant of the automaton and are often used for the portrayal of characters in films, Halloween and in [theme park](https://www.youtube.com/watch?v=mQETiT-SjmY&ab_channel=TPMvids) attractions. Here are more [examples](https://www.theatrecrafts.com/pages/home/topics/animatronics/).
+[Animatronics](https://en.wikipedia.org/wiki/Animatronics) (animation + electronics) refers to mechatronic puppets. They are a modern variant of the automaton and are often used for the portrayal of characters in films, Halloween and in [theme park](https://www.youtube.com/watch?v=mQETiT-SjmY&ab_channel=TPMvids) attractions. 
+<!-- Here are more [examples](https://www.theatrecrafts.com/pages/home/topics/animatronics/). -->
 
 
 #### Halloween
