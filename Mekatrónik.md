@@ -26,6 +26,17 @@ Tilgangur þessa hluta er að fá sýn á vélfræði eins og hvernig við breyt
 ---
 
 -->
+### Mótorar
+
+1. [Transistor](https://www.instructables.com/Transistors/)
+1. [Servo mótor](https://lastminuteengineers.com/servo-motor-arduino-tutorial/)
+   1. [MG995 Servo](https://www.electronicoscaldas.com/datasheet/MG995_Tower-Pro.pdf)
+   1. [Adafruit PCA9685 16-Channel Servo Driver](https://learn.adafruit.com/16-channel-pwm-servo-driver) og [Dronebot: vefgrein](https://dronebotworkshop.com/servo-motors-with-arduino/#PCA9685_Servo_Driver_Board)
+1. [DC mótor](https://www.instructables.com/Motors-and-Motion/)
+   1. [118 RPM HD Premium Planetary Gear Motor](https://www.servocity.com/118-rpm-hd-premium-planetary-gear-motor/)
+   1. [L298N DC Motor Driver](https://lastminuteengineers.com/l298n-dc-stepper-driver-arduino-tutorial/)
+
+---
 
 ### Mechanisms 
 In order to design and make [automata](https://en.wikipedia.org/wiki/Automaton) it is important to understand how different mechanisms work. No matter how complex a machine may be, it will still be based on simple mechanical principles. All automata make use of one or more mechanisms. You can make just about any machine or automata with 6 [simple machines](https://en.wikipedia.org/wiki/Simple_machine), either using one or a combination of them. A popular and fun example is the [Rube Goldberg machine](https://www.youtube.com/watch?v=RBOqfLVCDv8). 
