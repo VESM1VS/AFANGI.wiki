@@ -7,7 +7,7 @@
 1. [Transistor](https://www.instructables.com/Transistors/)
 1. [Servo mótor](https://lastminuteengineers.com/servo-motor-arduino-tutorial/)
    1. [MG995 Servo](https://www.electronicoscaldas.com/datasheet/MG995_Tower-Pro.pdf)
-   1. [Adafruit PCA9685 16-Channel Servo Driver](https://learn.adafruit.com/16-channel-pwm-servo-driver) og [grein](https://dronebotworkshop.com/servo-motors-with-arduino/#PCA9685_Servo_Driver_Board)
+   1. [Adafruit PCA9685 16-Channel Servo Driver](https://learn.adafruit.com/16-channel-pwm-servo-driver) og [Dronebot: vefgrein](https://dronebotworkshop.com/servo-motors-with-arduino/#PCA9685_Servo_Driver_Board)
 1. [DC mótor](https://www.instructables.com/Motors-and-Motion/)
    1. [118 RPM HD Premium Planetary Gear Motor](https://www.servocity.com/118-rpm-hd-premium-planetary-gear-motor/)
    1. [L298N DC Motor Driver](https://lastminuteengineers.com/l298n-dc-stepper-driver-arduino-tutorial/)
