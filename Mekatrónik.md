@@ -1,4 +1,5 @@
 Tilgangur þessa hluta er að fá sýn á vélfræði eins og hvernig við breytum snúningshreyfingu rafmagnsmótors í hreyfingu sem við þurfum hverju sinni. Við lærum á mótora og breytum hringhreyfingu í annarskonar hreyfingu. 
+
 Sjá nánar [Motors and Motion](https://www.instructables.com/Motors-and-Motion/).
 <!-- snúningsvægi, afl, kraft og gírun sem og skoðum  -->
 
