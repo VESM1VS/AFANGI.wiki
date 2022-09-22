@@ -2,7 +2,7 @@ Tilgangur þessa hluta er að fá sýn á vélfræði eins og hvernig við breyt
 <!-- snúningsvægi, afl, kraft og gírun sem og skoðum  -->
 
 - [Motors and Motion](https://www.instructables.com/Motors-and-Motion/) 
-- [Mechanism](https://www.robives.com/mechanism/)
+- [Basic mechanism](https://www.robives.com/mechanism/)
 - [Mechanisms (youtube)](https://www.youtube.com/playlist?list=PLhoXNQqrCmEfAaTf0AfQ1Ztxmz2DoZiCk)
 
 ---
