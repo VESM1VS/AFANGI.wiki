@@ -26,7 +26,6 @@ Sjá nánar [Motors and Motion](https://www.instructables.com/Motors-and-Motion/
 -->
 ### Mótorar
 
-1. [Transistor](https://www.instructables.com/Transistors/)
 1. [Servo mótor](https://lastminuteengineers.com/servo-motor-arduino-tutorial/)
    1. [MG995 Servo](https://www.electronicoscaldas.com/datasheet/MG995_Tower-Pro.pdf)
    1. [Adafruit PCA9685 16-Channel Servo Driver](https://learn.adafruit.com/16-channel-pwm-servo-driver) og [Dronebot: vefgrein](https://dronebotworkshop.com/servo-motors-with-arduino/#PCA9685_Servo_Driver_Board)
