@@ -11,7 +11,7 @@ Sjá nánar [Motors and Motion](https://www.instructables.com/Motors-and-Motion/
    - [SG90](https://lastminuteengineers.com/servo-motor-arduino-tutorial/)
    - [MG995](https://www.electronicoscaldas.com/datasheet/MG995_Tower-Pro.pdf)
    - [Servo tester](https://www.allelectronics.com/item/str-110/servo-tester/1.html), sjá [tengingar](https://www.youtube.com/watch?v=--bpb485i1Q).
-   - [16-Channel Servo Driver](https://learn.adafruit.com/16-channel-pwm-servo-driver) og [skýringar](https://dronebotworkshop.com/servo-motors-with-arduino/#PCA9685_Servo_Driver_Board)
+   - [16-Channel Servo Driver](https://dronebotworkshop.com/servo-motors-with-arduino/#PCA9685_Servo_Driver_Board)
 1. DC mótorar
    - [6V Hobby DC mótor](https://www.robotshop.com/media/files/pdf/datasheet-711.pdf)
    - [118 RPM HD Premium Planetary Gear Motor](https://www.servocity.com/118-rpm-hd-premium-planetary-gear-motor/)
