@@ -1,7 +1,4 @@
-Tilgangur þessa hluta er að fá sýn á vélfræði eins og hvernig við breytum snúningshreyfingu rafmagnsmótors í hreyfingu sem við þurfum hverju sinni. Við lærum á mótora og breytum hringhreyfingu í annarskonar hreyfingu. 
-
-Sjá nánar [Motors and Motion](https://www.instructables.com/Motors-and-Motion/).
-<!-- snúningsvægi, afl, kraft og gírun sem og skoðum  -->
+Tilgangur þessa hluta er að fá sýn á vélfræði eins og hvernig við breytum snúningshreyfingu rafmagnsmótors í hreyfingu sem við þurfum hverju sinni. Sjá t.d. [Motors and Motion](https://www.instructables.com/Motors-and-Motion/).
 
 ---
 
@@ -10,7 +7,7 @@ Sjá nánar [Motors and Motion](https://www.instructables.com/Motors-and-Motion/
 1. Servos
    - [SG90](https://lastminuteengineers.com/servo-motor-arduino-tutorial/)
    - [MG995](https://www.electronicoscaldas.com/datasheet/MG995_Tower-Pro.pdf)
-   - [Servo tester](https://www.allelectronics.com/item/str-110/servo-tester/1.html), sjá [tengingar](https://www.youtube.com/watch?v=--bpb485i1Q).
+   - [Servo tester](https://www.youtube.com/watch?v=--bpb485i1Q) og [hér](https://www.allelectronics.com/item/str-110/servo-tester/1.html)
    - [16-Channel Servo Driver](https://dronebotworkshop.com/servo-motors-with-arduino/#PCA9685_Servo_Driver_Board)
 1. DC mótorar
    - [6V Hobby DC mótor](https://www.robotshop.com/media/files/pdf/datasheet-711.pdf)
@@ -32,12 +29,12 @@ In order to design and make [automata](https://en.wikipedia.org/wiki/Automaton) 
 ---
 
 ### Animatronics
-[Animatronics](https://en.wikipedia.org/wiki/Animatronics) (animation + electronics) refers to mechatronic puppets. They are a modern variant of the automaton and are often used for the portrayal of characters in films, Halloween and in [theme park](https://www.youtube.com/watch?v=mQETiT-SjmY&ab_channel=TPMvids) attractions. 
+[Animatronics](https://en.wikipedia.org/wiki/Animatronics) (animation + electronics) refers to mechatronic puppets. They are a modern variant of the automaton and are often used for the portrayal of characters in films, Halloween and in [theme park](https://www.youtube.com/watch?v=mQETiT-SjmY&ab_channel=TPMvids) attractions. Here is an example of [Bandit the DIY Servo Animatronic Parrot](https://www.servomagazine.com/magazine/article/june2015_Koci).
+
 <!-- Here are more [examples](https://www.theatrecrafts.com/pages/home/topics/animatronics/). -->
 
 
 #### Halloween
-- [Bandit the DIY Servo Animatronic Parrot](https://www.servomagazine.com/magazine/article/june2015_Koci)
 - [Steve Koci: Simple motorized Props](https://www.youtube.com/watch?v=mDxZNeLr8nI&t=2s&ab_channel=Halstaff%27sAnimatronicWorkshop) 
 - [Spider hill props](https://www.spiderhillpropworks.com/ANIMATED-PROP-KITS_c_22.html)
 - [PVC samsettning](https://www.youtube.com/watch?v=l5vuAzrqrPg&t=95s)
