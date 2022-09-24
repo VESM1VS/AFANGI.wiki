@@ -35,7 +35,7 @@ In order to design and make [automata](https://en.wikipedia.org/wiki/Automaton) 
 
 
 #### Halloween
-- [Steve Koci: Simple motorized Props](https://www.youtube.com/watch?v=mDxZNeLr8nI&t=2s&ab_channel=Halstaff%27sAnimatronicWorkshop) 
+- [Steve Koci: Simple Halloween motorized Props](https://www.youtube.com/watch?v=mDxZNeLr8nI&t=2s&ab_channel=Halstaff%27sAnimatronicWorkshop) 
 - [Spider hill props](https://www.spiderhillpropworks.com/ANIMATED-PROP-KITS_c_22.html)
 - [PVC samsettning](https://www.youtube.com/watch?v=l5vuAzrqrPg&t=95s)
 - [Watchman](https://www.youtube.com/watch?v=2CHneeOAm94&ab_channel=FrightProps)
