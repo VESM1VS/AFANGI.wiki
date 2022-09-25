@@ -5,9 +5,12 @@
 1. [Rofar](https://www.instructables.com/lesson/Switches/)
 1. [Piezo Buzzer](https://www.youtube.com/watch?v=AQIayZgeqq4)
 1. [Transistor](https://www.instructables.com/Transistors/)
-1. [Servo mótor](https://lastminuteengineers.com/servo-motor-arduino-tutorial/)
-   1. [MG995 Servo](https://www.electronicoscaldas.com/datasheet/MG995_Tower-Pro.pdf)
-   1. [Adafruit PCA9685 16-Channel Servo Driver](https://learn.adafruit.com/16-channel-pwm-servo-driver) og [Dronebot: vefgrein](https://dronebotworkshop.com/servo-motors-with-arduino/#PCA9685_Servo_Driver_Board)
-1. [DC mótor](https://www.instructables.com/Motors-and-Motion/)
-   1. [118 RPM HD Premium Planetary Gear Motor](https://www.servocity.com/118-rpm-hd-premium-planetary-gear-motor/)
-   1. [L298N DC Motor Driver](https://lastminuteengineers.com/l298n-dc-stepper-driver-arduino-tutorial/)
+1. Servos
+   - [SG90](https://lastminuteengineers.com/servo-motor-arduino-tutorial/)
+   - [MG995](https://www.electronicoscaldas.com/datasheet/MG995_Tower-Pro.pdf)
+   - [Servo tester](https://www.youtube.com/watch?v=--bpb485i1Q) og [hér](https://www.allelectronics.com/item/str-110/servo-tester/1.html)
+   - [16-Channel Servo Driver](https://dronebotworkshop.com/servo-motors-with-arduino/#PCA9685_Servo_Driver_Board)
+1. DC mótorar
+   - [6V Hobby DC mótor](https://www.robotshop.com/media/files/pdf/datasheet-711.pdf)
+   - [118 RPM HD Premium Planetary Gear Motor](https://www.servocity.com/118-rpm-hd-premium-planetary-gear-motor/)
+   - [L298N DC Motor Driver](https://lastminuteengineers.com/l298n-dc-stepper-driver-arduino-tutorial/)
