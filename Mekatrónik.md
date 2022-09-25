@@ -1,4 +1,4 @@
-Tilgangur þessa hluta er að fá sýn á vélfræði eins og hvernig við breytum snúningshreyfingu rafmagnsmótors í hreyfingu sem við þurfum hverju sinni (t.d. línuleg). [Motors and Motion](https://www.instructables.com/Motors-and-Motion/).
+Tilgangur þessa hluta er að fá sýn á vélfræði eins og hvernig við breytum snúningshreyfingu rafmagnsmótors í hreyfingu sem við þurfum hverju sinni (t.d. línuleg), [Motors and Motion](https://www.instructables.com/Motors-and-Motion/).
 
 ---
 
