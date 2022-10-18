@@ -1,6 +1,6 @@
 ## Efnisyfirlit
 
-[Kennsluáætlun (pdf)](https://github.com/VESM1VS/AFANGI/blob/main/N%C3%A1ms%C3%A1%C3%A6tlun_haust_2022.pdf)
+[Kennsluáætlun (pdf)](https://github.com/VESM1VS/AFANGI/blob/main/N%C3%A1ms%C3%A1%C3%A6tlun_haust_2022_2.pdf)
 
 ---
 
