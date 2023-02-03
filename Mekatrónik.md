@@ -25,10 +25,10 @@ Tilgangur þessa hluta er að fá sýn á vélfræði eins og hvernig við breyt
 ### Mechanisms 
 In order to design and make [automata](https://en.wikipedia.org/wiki/Automaton) it is important to understand how different mechanisms work. No matter how complex a machine may be, it will still be based on simple mechanical principles. All automata make use of one or more mechanisms. You can make just about any machine or automata with 6 [simple machines](https://en.wikipedia.org/wiki/Simple_machine), either using one or a combination of them. A popular and fun example is the [Rube Goldberg machine](https://www.youtube.com/watch?v=RBOqfLVCDv8). 
 
-- [Basic mechanism](https://www.robives.com/mechanism/)
-- [Mechanisms (youtube)](https://www.youtube.com/playlist?list=PLhoXNQqrCmEfAaTf0AfQ1Ztxmz2DoZiCk)
 
 <!--
+- [Basic mechanism](https://www.robives.com/mechanism/)
+- [Mechanisms (youtube)](https://www.youtube.com/playlist?list=PLhoXNQqrCmEfAaTf0AfQ1Ztxmz2DoZiCk)
 - [Making Things Move (chapter 1)](https://github.com/VESM1VS/Efni/blob/main/Kennsluefni/making_things_move.pdf)
 -->
 
