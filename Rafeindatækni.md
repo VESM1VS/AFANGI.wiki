@@ -26,13 +26,6 @@
 
 ---
 
-### Rafrásarteikningar 
-1. [Tákn](https://learn.sparkfun.com/tutorials/how-to-read-a-schematic) 
-1. [Að teikna rafrás með Circuit Diagram (forrit)](https://www.circuit-diagram.org/)
-<!-- 1. [Reading Schematics (myndbönd)](https://www.youtube.com/playlist?list=PLRIGIzu0Z7KlgW8opExMBJRRqzabtFUkC) -->
-
----
-
 ### Margfaldarar
 ![Tafla yfir helstu margfaldara](https://electricala2z.com/wp-content/uploads/2019/07/word-image-42-e1562931424563.png)
 
@@ -45,3 +38,11 @@
 - [Allskonar reiknivélar](https://www.digikey.com/en/resources/online-conversion-calculators)
 
 ---
+
+### Rafrásarteikningar 
+1. [Tákn](https://learn.sparkfun.com/tutorials/how-to-read-a-schematic) 
+1. [Að teikna rafrás með Circuit Diagram (forrit)](https://www.circuit-diagram.org/)
+<!-- 1. [Reading Schematics (myndbönd)](https://www.youtube.com/playlist?list=PLRIGIzu0Z7KlgW8opExMBJRRqzabtFUkC) -->
+
+---
+
