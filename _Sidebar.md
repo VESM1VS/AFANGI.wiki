@@ -1,6 +1,8 @@
 ## Efnisyfirlit
 
+<!--
 [Kennsluáætlun (pdf)](https://github.com/VESM1VS/AFANGI/blob/main/VESM1VS05AU_Vor23_Sp%C3%B6nn1.pdf)
+-->
 
 ---
 
