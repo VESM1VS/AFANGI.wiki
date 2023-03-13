@@ -51,7 +51,7 @@ Oft blanda af tini, silfri og kopar.
 
 ---
 
-### Crimp töng
+### Crimp töng (sleppa)
 
 * [Dupont Crimp Tool Tutorial](https://www.instructables.com/Dupont-Crimp-Tool-Tutorial/)
 * [Myndband: Five Tricks for working with Dupont wires](https://www.youtube.com/watch?v=eI3fxTH6f6I)
