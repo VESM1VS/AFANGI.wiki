@@ -1,6 +1,7 @@
 ### Aðstaða og öryggi
 
 1. Hafa gott loftrými, t.d. opinn gluggi og vifta, ekki anda að þér reyknum.
+1. Nota öryggisgleraugu.
 1. Hafa undirlag sem þolir hita.
 1. Passa snúrur og umgengni í kring.
 1. Mundu að slökkva á lóðunartækinu í lok tímans.
