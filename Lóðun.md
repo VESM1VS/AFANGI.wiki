@@ -33,10 +33,10 @@ Oft blanda af tini, silfri og kopar.
 -->
 
 ### Tutorial og sýnidæmi
-1. [Electronics Class: Soldering](https://www.instructables.com/lesson/Soldering-1/)
-1. [Adafruit Guide To Excellent Soldering](https://learn.adafruit.com/adafruit-guide-excellent-soldering/tools)
-1. [Myndbönd: soldering & desoldering](https://learn.adafruit.com/collins-lab-soldering)
-1. [How to solder header pins](https://youtu.be/8Z-2wPWGnqE?t=124)
+1. [Soldering, setup](https://www.instructables.com/lesson/Soldering-1/) 
+1. [Algeng mistök](https://learn.adafruit.com/adafruit-guide-excellent-soldering/common-problems)
+1. [Að lóða og aflóða](https://learn.adafruit.com/collins-lab-soldering) (myndband)
+1. [How to solder header pins](https://youtu.be/8Z-2wPWGnqE?t=124) (myndband)
 
 <!--
 1. [Algeng mistök og hvernig má forðast þau](https://youtu.be/Fp37DPZVdRI)
