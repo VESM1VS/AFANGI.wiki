@@ -68,3 +68,4 @@ Oft blanda af tini, silfri og kopar.
 5. Raðtengd rafrás með led og takka.
    1. Búðu til rafrás á veroborði (perfboard) sem inniheldur; led, viðnám, víra, takka og inntakshaus.
    1. Tengdu rafrásina við aflgjafa og láttu led peruna loga með því að ýta á takkann.
+   1. losaðu takkann, eftir að þú hefur sýnt kennara virkni.
