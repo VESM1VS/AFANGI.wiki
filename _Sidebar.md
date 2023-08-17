@@ -1,7 +1,7 @@
 ## Efnisyfirlit
 
 <!--
-[Kennsluáætlun (pdf)](https://github.com/VESM1VS/AFANGI/blob/main/VESM1VS05AU_Vor23_Sp%C3%B6nn1.pdf)
+[Kennsluáætlun (pdf)]()
 
 ---
 
@@ -11,19 +11,22 @@
 ### Námsefni
 
 1. [Rafeindatækni](https://github.com/VESM1VS/afangi/wiki/Rafeindatækni)
-1. [Íhlutir](https://github.com/VESM1VS/afangi/wiki/Ihlutir)
 1. [Lóðun](https://github.com/VESM1VS/afangi/wiki/Lóðun)
 1. [2D hönnun](https://github.com/VESM1VS/AFANGI/wiki/2D-h%C3%B6nnun)
 1. [Laserskurður](https://github.com/VESM1VS/AFANGI/wiki/Laserskur%C3%B0ur)
 1. [Mekatrónik](https://github.com/VESM1VS/AFANGI/wiki/Mekatr%C3%B3nik)
+1. [Íhlutir](https://github.com/VESM1VS/afangi/wiki/Ihlutir)
+
 
 ---
 
 ### Verkefni
 
+<!--
 * [Verkefni 1](https://github.com/VESM1VS/AFANGI/blob/main/Verkefni/V1.md)
 * [Verkefni 2](https://github.com/VESM1VS/AFANGI/blob/main/Verkefni/V2.md)
 * [Verkefni 3](https://github.com/VESM1VS/AFANGI/blob/main/Verkefni/V3.md)
 * [Verkefni 4](https://github.com/VESM1VS/AFANGI/blob/main/Verkefni/V4.md)
+-->
 
 <br>
