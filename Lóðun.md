@@ -66,7 +66,10 @@ Oft blanda af tini, silfri og kopar.
 2. lóða íhluti t.d. viðnám og led í veroboard.
 3. lóðun inntakshaus (header).
 4. lóða víra saman (splicing) og nota herpihólk.
-5. Raðtengd rafrás með led og takka.
+
+### Verkefni
+
+Raðtengd rafrás með led og takka.
    1. Búðu til rafrás á veroborði (perfboard) sem inniheldur; led, viðnám, víra, takka og inntakshaus.
    1. Tengdu rafrásina við aflgjafa og láttu led peruna loga með því að ýta á takkann.
    1. losaðu takkann, eftir að þú hefur sýnt kennara virkni.
