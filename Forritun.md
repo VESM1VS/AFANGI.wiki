@@ -1,5 +1,4 @@
-## Forritun (í vinnslu)
-
+_í vinnslu_
 
 ### Python
 
@@ -15,7 +14,7 @@
 
 ---
 
-#### Kóðasýnidæmi
+### Kóðasýnidæmi
 
 1. Blink
 1. Takki
