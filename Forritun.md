@@ -14,9 +14,9 @@
 
 1. [Uppsetning](https://github.com/VESM1VS/Efni/blob/main/Kennsluefni/Tonny_uppsetning.md) 
 1. [Python tutorials](https://github.com/VESM1VS/AFANGI/blob/main/Kennsluefni/Python_Tutorial.pdf) (pdf)
-  1. Chapter 1: LED (bls. 52 - 69)
-  1. Chapter 2: Button & LED (bls. 70 - 80)
-  1. Chapter 7: Buzzer (bls. 118 - 125)
-  1. Chapter 8: Serial Communication (bls. 126 - 130)
+   1. Chapter 1: LED (bls. 52 - 69)
+   1. Chapter 2: Button & LED (bls. 70 - 80)
+   1. Chapter 7: Buzzer (bls. 118 - 125)
+   1. Chapter 8: Serial Communication (bls. 126 - 130)
 1. [MicroPython Programming with ESP32](https://randomnerdtutorials.com/getting-started-micropython-esp32-esp8266/)
 
