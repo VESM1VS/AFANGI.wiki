@@ -1,12 +1,13 @@
 ## Efnisyfirlit
 
+### Verkefni
+
+* [Verkefni 1](https://github.com/VESM1VS/AFANGI/blob/main/Verkefni/Verkefni1.md)
 <!--
-[Kennsluáætlun (pdf)]()
-
----
-
+* [Verkefni 2](https://github.com/VESM1VS/AFANGI/blob/main/Verkefni/V2.md)
+* [Verkefni 3](https://github.com/VESM1VS/AFANGI/blob/main/Verkefni/V3.md)
+* [Verkefni 4](https://github.com/VESM1VS/AFANGI/blob/main/Verkefni/V4.md)
 -->
-
 
 ### Námsefni
 
@@ -19,16 +20,5 @@
 1. [Íhlutir](https://github.com/VESM1VS/afangi/wiki/Ihlutir)
 
 
----
-
-### Verkefni
-
-
-* [Verkefni 1](https://github.com/VESM1VS/AFANGI/blob/main/Verkefni/Verkefni1.md)
-<!--
-* [Verkefni 2](https://github.com/VESM1VS/AFANGI/blob/main/Verkefni/V2.md)
-* [Verkefni 3](https://github.com/VESM1VS/AFANGI/blob/main/Verkefni/V3.md)
-* [Verkefni 4](https://github.com/VESM1VS/AFANGI/blob/main/Verkefni/V4.md)
--->
 
 <br>
