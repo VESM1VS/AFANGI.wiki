@@ -30,7 +30,7 @@
 
 ---
 
-#### Æfingar
+#### Æfingar (heimavinna)
 
 1. Náðu í Inkscape og lærðu á helstu tól og umhverfi
 1. Búðu til logo, sjá  [Logo design tutorials](https://www.youtube.com/playlist?list=PLynG8gQD-n8DUEHPGKj3fgQUSwIYyU7dk). 
