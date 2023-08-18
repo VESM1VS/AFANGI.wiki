@@ -7,6 +7,8 @@
 
 ![pinout](https://github.com/VESM1VS/AFANGI/blob/main/Myndir/ESP32S3_Pinout.png)
 
+<br>
+
 ---
 
 ### Kóðasýnidæmi
