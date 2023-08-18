@@ -19,6 +19,22 @@ In order to design and make [automata](https://en.wikipedia.org/wiki/Automaton) 
 
 ---
 
+### Mótorar og íhlutir
+
+1. Servos
+   - [SG90](https://lastminuteengineers.com/servo-motor-arduino-tutorial/)
+   - MG90 
+   - [MG995](https://www.electronicoscaldas.com/datasheet/MG995_Tower-Pro.pdf) _120 gráður_
+   - [Servo tester](https://www.youtube.com/watch?v=--bpb485i1Q) og [hér](https://www.allelectronics.com/item/str-110/servo-tester/1.html)
+   - [16-Channel Servo Driver](https://dronebotworkshop.com/servo-motors-with-arduino/#PCA9685_Servo_Driver_Board)
+1. DC mótorar
+   - [6V Hobby DC mótor](https://www.robotshop.com/media/files/pdf/datasheet-711.pdf)
+   - [170 RPM Econ Gear Motor (litli)](https://www.servocity.com/170-rpm-econ-gear-motor/)
+   - [118 RPM HD Premium Planetary Gear Motor (stóri)](https://www.servocity.com/118-rpm-hd-premium-planetary-gear-motor/)
+   - [L298N DC Motor Driver](https://lastminuteengineers.com/l298n-dc-stepper-driver-arduino-tutorial/)
+
+---
+
 <!-- 
 - [Cauldron creep](https://www.youtube.com/watch?v=4t6pAuB6jDY), [teikningar og mælingar](http://devilschariot.blogspot.com/)
 - [How To Scissor Prop part 1](https://www.youtube.com/watch?v=z1G8xuvyhHk&ab_channel=deoblo85),  [scissor part 2](https://www.youtube.com/watch?v=dj2RxPFyLcM&ab_channel=deoblo85), [Zombie clown prop with scissor](https://www.youtube.com/watch?v=Cjkal0K9-PI&ab_channel=deoblo85)
