@@ -11,17 +11,6 @@
 1. [Diodes](https://www.instructables.com/lesson/Diodes/)
 1. [Rofar](https://www.instructables.com/lesson/Switches/)
 1. [Piezo Buzzer](https://www.youtube.com/watch?v=AQIayZgeqq4)
-1. Servos
-   - [SG90](https://lastminuteengineers.com/servo-motor-arduino-tutorial/)
-   - MG90 
-   - [MG995](https://www.electronicoscaldas.com/datasheet/MG995_Tower-Pro.pdf) _120 gráður_
-   - [Servo tester](https://www.youtube.com/watch?v=--bpb485i1Q) og [hér](https://www.allelectronics.com/item/str-110/servo-tester/1.html)
-   - [16-Channel Servo Driver](https://dronebotworkshop.com/servo-motors-with-arduino/#PCA9685_Servo_Driver_Board)
-1. DC mótorar
-   - [6V Hobby DC mótor](https://www.robotshop.com/media/files/pdf/datasheet-711.pdf)
-   - [170 RPM Econ Gear Motor (litli)](https://www.servocity.com/170-rpm-econ-gear-motor/)
-   - [118 RPM HD Premium Planetary Gear Motor (stóri)](https://www.servocity.com/118-rpm-hd-premium-planetary-gear-motor/)
-   - [L298N DC Motor Driver](https://lastminuteengineers.com/l298n-dc-stepper-driver-arduino-tutorial/)
 
 <!-- 1. [Transistor](https://www.instructables.com/Transistors/) -->
 <!-- 
