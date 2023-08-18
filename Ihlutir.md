@@ -1,7 +1,11 @@
 <!--
 1. [Arduino Uno (myndband)](https://www.youtube.com/watch?v=CSx6k-zXlLE&list=PLYutciIGBqC2FdMRLZIbPJ-pr7_0KByDN&index=2)
 -->
+![Starter Kit ESP32](https://github.com/VESM1VS/AFANGI/blob/main/Myndir/Ultimate.jpg)
 
+---
+
+#### Íhlutir (nánar)
 1. [Brauðbretti & Perfboards (myndband)](https://learn.adafruit.com/collins-lab-breadboards-and-perfboards) og [PCB Basics](https://learn.sparkfun.com/tutorials/pcb-basics)
 1. [Viðnám](https://www.instructables.com/lesson/Resistors/) 
 1. [Diodes](https://www.instructables.com/lesson/Diodes/)
