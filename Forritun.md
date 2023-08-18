@@ -1,4 +1,4 @@
-_í vinnslu_
+# _í vinnslu_
 
 ### Python
 
