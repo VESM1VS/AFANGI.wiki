@@ -27,3 +27,14 @@
 
 ---
 ![Inkskape umhverfið](https://github.com/VESM1VS/afangi/blob/main/Myndir/900px-Inkscape-program-overview.jpg)
+
+---
+
+#### Æfingar
+
+1. Náðu í Inkscape og lærðu á helstu tól og umhverfi
+1. Búðu til logo, sjá  [Logo design tutorials](https://www.youtube.com/playlist?list=PLynG8gQD-n8DUEHPGKj3fgQUSwIYyU7dk). 
+1. Helstu aðgerðir:
+  1. form (e. shape) og formaðgerðir t.d; fylling (e. fill), útlínur (e. stroke), hópar (e. groups) og hæð (e. level).
+  1. línu og ferla (e. path) notkun; Bezier verkfærið og það sem á við með því t.d; bræða saman (e. union), skörun (e. intersection), sundra (e. subpath, break apart) og sameina (e. combining), fríhendis (e. freehand), innfella (e. inset) og útfella (e. outset).
+  1. litir, texti og leturgerð.
