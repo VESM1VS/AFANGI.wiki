@@ -2,7 +2,6 @@ Tölvustýrðar laserskurðarvélar eru notaðar til að skera og grafa í efni.
 
 Flest lífræn efni er hægt að skera auðveldlega, þar með talin plastefni og timbur. Málma er erfiðara að skera með kraftlitlum CO2 laserum en með kraftmeiri laserum í kílówattaskalanum sem nota aðrar ljóstíðnir er auðvelt að skera í gegnum málma. [FabWiki](http://wiki.fablab.is/wiki/Laserskur%C3%B0ur)
 
-* [Laser cutting projects](https://www.instructables.com/workshop/laser-cutting/projects/)
 
 ---
 
@@ -10,6 +9,8 @@ Flest lífræn efni er hægt að skera auðveldlega, þar með talin plastefni o
 * [Laser cutting basics](https://www.instructables.com/Laser-Cutting-Basics/)
 * [10 Tips and Tricks for Laser Engraving and Cutting](https://www.instructables.com/10-Tips-and-Tricks-for-Laser-Engraving-and-Cutting/)
 * [Nafnspjald, fablab](https://youtu.be/iF8Tn-4U7_M?list=PLm7mAipxdK9_usfFFY3WY84ZJknJEeiUZ)
+* [Laser cutting projects](https://www.instructables.com/workshop/laser-cutting/projects/)
+
 <!-- * [Inkscape For Laser Cutting (myndband)](https://www.youtube.com/watch?v=fCw5lE_vbbc) -->
 
 ---
