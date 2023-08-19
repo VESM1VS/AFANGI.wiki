@@ -21,7 +21,6 @@ Tilgangur þessa hluta er að fá sýn á vélfræði eins og hvernig við breyt
    - [L298N DC Motor Driver](https://lastminuteengineers.com/l298n-dc-stepper-driver-arduino-tutorial/)
 
 ---
-<!
 
 <!--
 In order to design and make [automata](https://en.wikipedia.org/wiki/Automaton) it is important to understand how different mechanisms work. 
