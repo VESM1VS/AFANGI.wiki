@@ -5,7 +5,7 @@
 1. [Python tutorials](https://github.com/VESM1VS/AFANGI/blob/main/Kennsluefni/Python_Tutorial.pdf) (pdf sem fylgir starter kit)
    1. Chapter 1: LED (bls. 52 - 69)
    1. Chapter 2: Button & LED (bls. 70 - 80)
-   1. Chapter 7: Buzzer (bls. 118 - 125)
+   1. Chapter 7: Buzzer (bls. 118 - 123)
 
 > _ítarefni: [MicroPython Programming with ESP32](https://randomnerdtutorials.com/getting-started-micropython-esp32-esp8266/)_
 
