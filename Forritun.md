@@ -8,7 +8,7 @@
    1. Chapter 7: Buzzer (bls. 118 - 125)
    1. Chapter 8: Serial Communication (bls. 126 - 130)
 
-> ítarefni: [MicroPython Programming with ESP32](https://randomnerdtutorials.com/getting-started-micropython-esp32-esp8266/)
+> _ítarefni: [MicroPython Programming with ESP32](https://randomnerdtutorials.com/getting-started-micropython-esp32-esp8266/)_
 
 <!-- (https://github.com/VESM1VS/Efni/blob/main/Kennsluefni/Tonny_uppsetning.md) -->
 
@@ -18,5 +18,5 @@
 
 ![pinout](https://github.com/VESM1VS/AFANGI/blob/main/Myndir/ESP32S3_Pinout.png)
 
-> [Ultimate Starter Kit for ESP32 S3](https://github.com/Freenove/Freenove_Ultimate_Starter_Kit_for_ESP32_S3)
+> _[Ultimate Starter Kit for ESP32 S3](https://github.com/Freenove/Freenove_Ultimate_Starter_Kit_for_ESP32_S3)_
 
