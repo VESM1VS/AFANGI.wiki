@@ -6,7 +6,6 @@
    1. Chapter 1: LED (bls. 52 - 69)
    1. Chapter 2: Button & LED (bls. 70 - 80)
    1. Chapter 7: Buzzer (bls. 118 - 125)
-   1. Chapter 8: Serial Communication (bls. 126 - 130)
 
 > _ítarefni: [MicroPython Programming with ESP32](https://randomnerdtutorials.com/getting-started-micropython-esp32-esp8266/)_
 
