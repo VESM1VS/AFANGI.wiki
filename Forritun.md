@@ -20,4 +20,3 @@
 
 > [Ultimate Starter Kit for ESP32 S3](https://github.com/Freenove/Freenove_Ultimate_Starter_Kit_for_ESP32_S3)
 
----
