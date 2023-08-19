@@ -1,6 +1,6 @@
 Tilgangur þessa hluta er að fá sýn á vélfræði eins og hvernig við breytum snúningshreyfingu rafmagnsmótors í hreyfingu sem við þurfum hverju sinni (t.d. línuleg), [Motors and Motion](https://www.instructables.com/Motors-and-Motion/).
 
-Þegar kemur að hönnun og smíði sjálfvirkar vélar, [automata](https://en.wikipedia.org/wiki/Automaton) þá er mikilvægt að skilja hvernig mismunandi mekanismi virkar. Alla vélar einfaldar og flóknar byggja á einni eða samsettningu af sex einföldum véla, [simple machines](https://en.wikipedia.org/wiki/Simple_machine). [Rube Goldberg machine](https://www.youtube.com/watch?v=RBOqfLVCDv8) er eitt skemmtilegt dæmi um þetta.
+Þegar kemur að hönnun og smíði sjálfvirkar vélar, [automata](https://en.wikipedia.org/wiki/Automaton) þá er mikilvægt að skilja hvernig mismunandi mekanismi virkar. Alla vélar einfaldar og flóknar byggja á einni eða samsettningu af sex einföldum vélum, [simple machines](https://en.wikipedia.org/wiki/Simple_machine). [Rube Goldberg machine](https://www.youtube.com/watch?v=RBOqfLVCDv8) er eitt skemmtilegt dæmi um þetta.
 
 [Animatronics](https://en.wikipedia.org/wiki/Animatronics) (animation + electronics) vísar í vélrænar brúður. Þær eru nútíma útgáfur af sjálfvirkum vélum og eru oft notaðar í hrekkjavöku, kvikmyndum og [skemmtigörðum](https://www.youtube.com/watch?v=mQETiT-SjmY&ab_channel=TPMvids). Hér er dæmi um [DIY Servo Animatronic Parrot](https://www.servomagazine.com/magazine/article/june2015_Koci).
 
