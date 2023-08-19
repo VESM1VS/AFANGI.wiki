@@ -1,6 +1,12 @@
 Tilgangur þessa hluta er að fá sýn á vélfræði eins og hvernig við breytum snúningshreyfingu rafmagnsmótors í hreyfingu sem við þurfum hverju sinni (t.d. línuleg), [Motors and Motion](https://www.instructables.com/Motors-and-Motion/).
 
-### Mótorar og íhlutir
+Þegar kemur að hönnun og smíði sjálfvirkar vélar, [automata](https://en.wikipedia.org/wiki/Automaton) þá er mikilvægt að skilja hvernig mismunandi mekanismi virkar. Alla vélar einfaldar og flóknar byggja á einni eða fleiri af sex einföldum vélum, [simple machines](https://en.wikipedia.org/wiki/Simple_machine). [Rube Goldberg machine](https://www.youtube.com/watch?v=RBOqfLVCDv8) er vinsælt og skemmtilegt dæmi.
+
+[Animatronics](https://en.wikipedia.org/wiki/Animatronics) (animation + electronics) vísar í vélrænar brúður. Þær eru nútíma útgáfur af sjálfvirkum vélum og eru oft notaðar í hrekkjavöku, kvikmyndum og [skemmtigörðum](https://www.youtube.com/watch?v=mQETiT-SjmY&ab_channel=TPMvids). Hér er dæmi um [DIY Servo Animatronic Parrot](https://www.servomagazine.com/magazine/article/june2015_Koci).
+
+---
+
+### Mótorar 
 
 1. Servos
    - [SG90](https://lastminuteengineers.com/servo-motor-arduino-tutorial/)
@@ -15,10 +21,12 @@ Tilgangur þessa hluta er að fá sýn á vélfræði eins og hvernig við breyt
    - [L298N DC Motor Driver](https://lastminuteengineers.com/l298n-dc-stepper-driver-arduino-tutorial/)
 
 ---
+<!
 
-### Mechanisms 
-In order to design and make [automata](https://en.wikipedia.org/wiki/Automaton) it is important to understand how different mechanisms work. No matter how complex a machine may be, it will still be based on simple mechanical principles. All automata make use of one or more mechanisms. You can make just about any machine or automata with 6 [simple machines](https://en.wikipedia.org/wiki/Simple_machine), either using one or a combination of them. A popular and fun example is the [Rube Goldberg machine](https://www.youtube.com/watch?v=RBOqfLVCDv8). 
-
+<!--
+In order to design and make [automata](https://en.wikipedia.org/wiki/Automaton) it is important to understand how different mechanisms work. 
+No matter how complex a machine may be, it will still be based on simple mechanical principles. All automata make use of one or more mechanisms. You can make just about any machine or automata with 6 [simple machines](https://en.wikipedia.org/wiki/Simple_machine), either using one or a combination of them. A popular and fun example is the [Rube Goldberg machine](https://www.youtube.com/watch?v=RBOqfLVCDv8). 
+-->
 
 <!--
 - [Basic mechanism](https://www.robives.com/mechanism/)
@@ -26,11 +34,10 @@ In order to design and make [automata](https://en.wikipedia.org/wiki/Automaton) 
 - [Making Things Move (chapter 1)](https://github.com/VESM1VS/Efni/blob/main/Kennsluefni/making_things_move.pdf)
 -->
 
----
 
-### Animatronics
+<!--
 [Animatronics](https://en.wikipedia.org/wiki/Animatronics) (animation + electronics) refers to mechatronic puppets. They are a modern variant of the automaton and are often used for the portrayal of characters in films, Halloween and in [theme park](https://www.youtube.com/watch?v=mQETiT-SjmY&ab_channel=TPMvids) attractions. Here is an example of [DIY Servo Animatronic Parrot](https://www.servomagazine.com/magazine/article/june2015_Koci).
-
+-->
 
 <!-- 
 - [Cauldron creep](https://www.youtube.com/watch?v=4t6pAuB6jDY), [teikningar og mælingar](http://devilschariot.blogspot.com/)
