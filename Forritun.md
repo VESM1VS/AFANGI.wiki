@@ -6,7 +6,7 @@
 1. [Python tutorials](https://github.com/VESM1VS/AFANGI/blob/main/Kennsluefni/Python_Tutorial.pdf) (pdf sem fylgir starter kit)
    1. Chapter 1: Project 1.2 Blink (bls. 62 - 69)
    1. Chapter 2: Project 2.1 Button & LED (bls. 70 - 75)
-   1. Chapter 2: Project 2.2 MINI table lampp (bls. 76 - 80)
+   1. Chapter 2: Project 2.2 MINI table lamp (bls. 76 - 80)
    1. Chapter 7: Project 7.1 Doorbell (bls. 118 - 123)
    1. Chapter 7: Project 7.2 Alertor (bls. 124 - 125)
 
