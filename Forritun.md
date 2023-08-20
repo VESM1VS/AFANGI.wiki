@@ -3,7 +3,7 @@
 1. [Install Python 3](https://www.python.org/downloads/)
 1. [Uppsetning á umhverfi fyrir ESP32](https://github.com/VESM2VT/ESP32/blob/main/verkefni/Timaverkefni0.md) 
 1. Grunnatriðin í [Micropython forritun](https://randomnerdtutorials.com/micropython-programming-basics-esp32-esp8266/)
-1. [Python tutorials](https://github.com/VESM1VS/AFANGI/blob/main/Kennsluefni/Python_Tutorial.pdf) (pdf sem fylgir starter kit)
+1. [Python tutorials](https://github.com/VESM1VS/AFANGI/blob/main/Kennsluefni/Python_Tutorial.pdf) (pdf) og [kóðaskrár](https://github.com/VESM1VS/AFANGI/tree/main/python)
    1. Chapter 1: Project 1.2 Blink (bls. 62 - 69)
    1. Chapter 2: Project 2.1 Button & LED (bls. 70 - 75)
    1. Chapter 2: Project 2.2 MINI table lamp (bls. 76 - 80)
