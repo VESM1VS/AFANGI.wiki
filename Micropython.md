@@ -5,7 +5,8 @@
 1. [Python tutorials](https://github.com/VESM1VS/AFANGI/blob/main/Kennsluefni/Python_Tutorial.pdf) (pdf) og [kóðaskrár](https://github.com/Freenove/Freenove_Ultimate_Starter_Kit_for_ESP32_S3/tree/main/Python/Python_Codes)
 
 <!--
-> Ítarefni: [MicroPython Programming with ESP32](https://randomnerdtutorials.com/getting-started-micropython-esp32-esp8266/)
+- [MicroPython tutorial for ESP32](https://docs.micropython.org/en/latest/esp32/tutorial/index.html#micropython-tutorial-for-esp32)]
+- [MicroPython Programming with ESP32](https://randomnerdtutorials.com/getting-started-micropython-esp32-esp8266/)
 -->
 
 
