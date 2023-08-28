@@ -65,6 +65,6 @@ Oft blanda af tini, silfri og kopar.
 1. Klippa niður jumpers og lóða í veroboard (prófa líka fjölþætta víra).
 2. lóða íhluti t.d. viðnám og led í veroboard.
 3. lóðun inntakshaus (header).
-4. lóða víra saman (splicing) og nota herpihólk.
+4. _Ef tími gefst (eftir verkefni 2); lóða víra saman (Y splicing) og nota herpihólk._
 
 
