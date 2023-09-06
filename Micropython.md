@@ -17,5 +17,7 @@
 
 ![pinout](https://github.com/VESM1VS/AFANGI/blob/main/Myndir/ESP32S3_Pinout.png)
 
+Ekki nota pinna; GPIO0, GPIO45, GPIO46, GPIO3, GPIO19 og GPIO20.
+ 
 > _[Ultimate Starter Kit for ESP32 S3](https://github.com/Freenove/Freenove_Ultimate_Starter_Kit_for_ESP32_S3)_
 
