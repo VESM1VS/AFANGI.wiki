@@ -7,7 +7,7 @@
 * [Verkefni 3](https://github.com/VESM1VS/AFANGI/blob/main/Verkefni/Verkefni3.md)
 * [Verkefni 4](https://github.com/VESM1VS/AFANGI/blob/main/Verkefni/Verkefni4.md)
 * [Verkefni 5](https://github.com/VESM1VS/AFANGI/blob/main/Verkefni/Verkefni5.md)
-* Verkefni 6 (væntanlegt)
+* [Verkefni 6] (https://github.com/VESM1VS/AFANGI/blob/main/Verkefni/Verkefni6.md)
 * Verkefni 7 (væntanlegt)
 
 ### Námsefni
