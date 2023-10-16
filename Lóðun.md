@@ -53,21 +53,17 @@ Oft blanda af tini, silfri og kopar.
 
 ---
 
-### Crimp töng (sleppa)
-
-* [Dupont Crimp Tool Tutorial](https://www.instructables.com/Dupont-Crimp-Tool-Tutorial/)
-* [Myndband: Five Tricks for working with Dupont wires](https://www.youtube.com/watch?v=eI3fxTH6f6I)
-
----
-
 ### Æfingar
 
 1. Klippa niður jumpers og lóða í veroboard (prófa líka fjölþætta víra).
 1. lóðun inntakshaus (header).
 1. _Ef tími gefst (eftir verkefni 2); lóða víra saman (Y splicing) og nota herpihólk._
 
-<!--
-2. lóða íhluti t.d. viðnám og led í veroboard.
+---
 
--->
+### Crimp töng (sleppa)
+
+* [Dupont Crimp Tool Tutorial](https://www.instructables.com/Dupont-Crimp-Tool-Tutorial/)
+* [Myndband: Five Tricks for working with Dupont wires](https://www.youtube.com/watch?v=eI3fxTH6f6I)
+
 
