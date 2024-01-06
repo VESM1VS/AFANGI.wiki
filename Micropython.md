@@ -1,4 +1,4 @@
-### _Í vinnslu_
+### Micropython
 
 1. [Uppsetning á umhverfi fyrir ESP32](https://github.com/VESM1VS/AFANGI/blob/main/Kennsluefni/ESP_Uppsetning.md) 
 1. [Kóðasýnidæmi](https://github.com/VESM1VS/AFANGI/tree/main/python)
