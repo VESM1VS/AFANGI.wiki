@@ -1,6 +1,6 @@
 ### _Í vinnslu_
 
-1. [Uppsetning á umhverfi fyrir ESP32](https://github.com/VESM2VT/ESP32/blob/main/verkefni/Timaverkefni0.md) 
+1. [Uppsetning á umhverfi fyrir ESP32](https://github.com/VESM1VS/AFANGI/blob/main/Kennsluefni/ESP_Uppsetning.md) 
 1. [Kóðasýnidæmi](https://github.com/VESM1VS/AFANGI/tree/main/python)
 1. [Stafræn gildi](https://github.com/VESM2VT/ESP32/blob/main/kennsluefni/digital.md)
 1. [Hliðræn gildi](https://github.com/VESM2VT/ESP32/blob/main/kennsluefni/analog.md)
