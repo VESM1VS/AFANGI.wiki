@@ -6,11 +6,8 @@
 * [Verkefni 2](https://github.com/VESM1VS/AFANGI/blob/main/Verkefni/V2.md)
 * [Verkefni 3](https://github.com/VESM1VS/AFANGI/blob/main/Verkefni/V3.md)
 * [Verkefni 4](https://github.com/VESM1VS/AFANGI/blob/main/Verkefni/V4.md)
-<!--
 * [Verkefni 5](https://github.com/VESM1VS/AFANGI/blob/main/Verkefni/V5.md)
-* [Verkefni 6](https://github.com/VESM1VS/AFANGI/blob/main/Verkefni/V6.md)
-* [Verkefni 7](https://github.com/VESM1VS/AFANGI/blob/main/Verkefni/Verkefni7.md)
--->
+
 ### Námsefni
 
 1. [Rafeindatækni](https://github.com/VESM1VS/afangi/wiki/Rafeindatækni)
