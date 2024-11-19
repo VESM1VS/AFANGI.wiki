@@ -5,7 +5,7 @@
 1. [Stafræn gildi](https://github.com/VESM2VT/ESP32/blob/main/kennsluefni/digital.md)
 1. [Hliðræn gildi](https://github.com/VESM2VT/ESP32/blob/main/kennsluefni/analog.md)
 1. [Python tutorials](https://github.com/VESM1VS/AFANGI/blob/main/Kennsluefni/Python_Tutorial.pdf) (pdf) og [kóðaskrár](https://github.com/Freenove/Freenove_Ultimate_Starter_Kit_for_ESP32_S3/tree/main/Python/Python_Codes)
-1. [Wokwi hermir](https://wokwi.com/)
+1. [Wokwi hermir](https://wokwi.com/esp32)
 
 ---
 
