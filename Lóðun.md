@@ -34,7 +34,6 @@ Oft blanda af tini, silfri og kopar.
 -->
 
 ### Tutorial og sýnidæmi
-1. [Soldering, setup](https://www.instructables.com/lesson/Soldering-1/) 
 1. [Algeng mistök](https://learn.adafruit.com/adafruit-guide-excellent-soldering/common-problems)
 1. [Að lóða og aflóða](https://learn.adafruit.com/collins-lab-soldering) (myndband)
 1. [How to solder header pins](https://youtu.be/8Z-2wPWGnqE?t=124) (myndband)
