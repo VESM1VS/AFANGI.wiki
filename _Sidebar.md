@@ -1,7 +1,5 @@
 ## Efnisyfirlit
 
-### Námsefni
-
 1. [Rafeindatækni](https://github.com/VESM1VS/afangi/wiki/Rafeindatækni)
 1. [Íhlutir](https://github.com/VESM1VS/AFANGI/wiki/Íhlutir)
 1. [Lóðun](https://github.com/VESM1VS/afangi/wiki/Lóðun)
