@@ -1,5 +1,6 @@
 ## Efnisyfirlit
 
+1. [Verkefni](https://github.com/VESM1VS/AFANGI/tree/main/Verkefni)
 1. [Rafeindatækni](https://github.com/VESM1VS/afangi/wiki/Rafeindatækni)
 1. [Micropython](https://github.com/VESM1VS/AFANGI/wiki/Micropython) 
 1. [Lóðun](https://github.com/VESM1VS/afangi/wiki/Lóðun)
