@@ -44,7 +44,7 @@ Oft blanda af tini, silfri og kopar.
 
 ---
 
-### Vírar
+### Vírar 
 * [Að vinna með víra](https://learn.sparkfun.com/tutorials/working-with-wire)
 * [Að lóða vír saman](https://www.youtube.com/watch?v=Zu3TYBs65FM) (myndband)
 * [Splicing (Y)](https://youtu.be/eI3fxTH6f6I?t=245) (mynband)
