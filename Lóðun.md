@@ -56,6 +56,7 @@ Oft blanda af tini, silfri og kopar.
 
 1. Klippa niður jumpers og lóða í veroboard (prófa líka fjölþætta víra).
 1. lóðun inntakshaus (header).
+1. Rafrás: LED, viðnám, header, jumber.
 
 <!--
 
