@@ -12,8 +12,7 @@
 ### Lóðun 
 1. Nota rakan svamp til að hreinsa odd í byrjun og í lokin.
 1. Hreinsaðu odd í hvert sinn sem þú lóðar.
-1. 315 gráður Celsíur fyrir snögga lóðun á punktum, 60/40 tin (60% tin, 40% blý)
-1. 370 gráður fyrir holur snögglega, 60/40 tin.
+1. 350 -370 gráður fyrir holur snögglega, 60/40 tin.
 1. Ef of mikill hiti eða of lengi þá hætta á að bræða rásir (e. circuits).
 1. Ef of lítill hiti þá færðu kalda lóðningu (e. cold solder joint) sem lítur út einsog dropi.
 
